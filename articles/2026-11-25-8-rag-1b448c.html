@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>企业 AI 第一期为什么一做大就烂尾？8 小时垂直切片与工业级 RAG 硬过滤实操｜融生道｜FDE现场日记</title>
+  <meta name="description" content="企业 AI 首期交付必须窄而完整，绝不能宽而残缺。挑出不依赖跨部门开接口、8 小时内能跑通“输入—处理—结果”闭环的单一卡点，把 2 小时人工活压到 10 分钟即可交卷；工业知识库检索前必须加 SQL 元数据硬过滤，用确定性规则框死 80% 主干流程。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 私有知识库与防幻觉">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-11-25-8-rag-1b448c.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="企业 AI 第一期为什么一做大就烂尾？8 小时垂直切片与工业级 RAG 硬过滤实操">
+  <meta property="og:description" content="企业 AI 首期交付必须窄而完整，绝不能宽而残缺。挑出不依赖跨部门开接口、8 小时内能跑通“输入—处理—结果”闭环的单一卡点，把 2 小时人工活压到 10 分钟即可交卷；工业知识库检索前必须加 SQL 元数据硬过滤，用确定性规则框死 80% 主干流程。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "企业 AI 第一期为什么一做大就烂尾？8 小时垂直切片与工业级 RAG 硬过滤实操",
+      "description": "企业 AI 首期交付必须窄而完整，绝不能宽而残缺。挑出不依赖跨部门开接口、8 小时内能跑通“输入—处理—结果”闭环的单一卡点，把 2 小时人工活压到 10 分钟即可交卷；工业知识库检索前必须加 SQL 元数据硬过滤，用确定性规则框死 80% 主干流程。",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "inLanguage": "zh-CN",
+      "articleSection": "私有知识库与防幻觉",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "私有知识库与防幻觉"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-11-25-8-rag-1b448c.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "首期只切这么窄的一个小点，老板会不会觉得太简单、不值得立项付钱？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "老板最怕投几十万等半年连个水花都看不见，从不会嫌弃切口精准。只要这个窄切片对准的是高频出血点——比如把每天耗时两小时的报价核对压到十分钟、把人工漏审率直接拦下来——第一周就能算出实打实省下的工时与错单赔款。第一个“主题”站稳了，后面顺着同一条价值主线加权限、扩部门，预算审批反而一路绿灯。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我们公司的历史产品手册和合同模板有上千份，做知识库时怎么防止 AI 把老政策当新政策乱答？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "千万别把上千份文档直接拖进通用知识库切块。入库前先给每份文件打上硬标签（适用产品型号、生效日期、废止状态、可查阅岗位），在员工提问的瞬间，系统底层先用 SQL 条件语句把已废止和非本型号的文档全部剔除，只允许大模型在唯一生效的那几页资料里找依据。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "现在大家都在讲全自动多智能体（Agent），为什么你们做企业交付反而强调 80% 用死板的条件分支？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "企业日常业务要的是每次执行结果一致、出问题能立刻查出卡在哪一步，这恰恰是自由发挥的大模型最薄弱的地方。用确定性的条件判断把 80% 的标准流转锁死，只在“客户发来一段乱七八糟的语音或非标询盘需要提取意图”这种模糊节点挂一个轻量 Agent，系统既稳又能按期验收结款。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：私有知识库与防幻觉 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-11-25</span>
+          <span>主题：私有知识库与防幻觉</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">私有知识库与防幻觉</span>
+        </div>
+        <h1>企业 AI 第一期为什么一做大就烂尾？8 小时垂直切片与工业级 RAG 硬过滤实操</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>企业 AI 首期交付必须窄而完整，绝不能宽而残缺。挑出不依赖跨部门开接口、8 小时内能跑通“输入—处理—结果”闭环的单一卡点，把 2 小时人工活压到 10 分钟即可交卷；工业知识库检索前必须加 SQL 元数据硬过滤，用确定性规则框死 80% 主干流程。</div>
+        
+      </header>
+      <blockquote><p><strong>核心结论（给没时间看长文的业务负责人）</strong>：企业 AI 首期交付必须窄而完整，绝不能宽而残缺。挑出不依赖跨部门开接口、8 小时内能跑通“输入—处理—结果”闭环的单一卡点，把 2 小时人工活压到 10 分钟即可交卷；工业知识库检索前必须加 SQL 元数据硬过滤，用确定性规则框死 80% 主干流程。</p></blockquote>
+<hr>
+<h2>一、会议室里越聊越大的方案，往往死在半路</h2>
+<p>在企业驻场做交付这两年，我见过最普遍的翻车剧本高度一致：项目启动会上原本只想解决“销售报价核对太慢”这一个小痛点，聊着聊着技术部门要加统一权限中台，运营主管想顺便接通旧 ERP 接口，老板再补一句“干脆把售后客服和审批流也一起打通”。整份方案听起来滴水不漏，排期直接拉长到三个月，最后落得前端只有空壳演示、后端卡死在旧系统权限上的烂尾结局。</p>
+<p>第一期工程的铁律只有八个字：窄而完整，拒绝残缺。只有漂亮界面却拿不到结果的演示，业务员看一眼就知道是玩具；只有后台模型接口却没有顺手入口的半成品，一线员工根本摸不着。哪怕首期范围窄到只处理一张表格，也必须让操作员当天能输入真实单据、当天跑完校验、当天拿到可直接发给客户的成品文件。</p>
+<p>为了逼团队砍掉水分，我们在内部立了一条「8 小时范围约束」纪律。8 小时是一道设计标尺：如果一个首期小工具在 8 小时内搭不出可跑通的闭环，往往代表问题切得还不够细。把一线员工每天耗费 2 小时手工整理的核对流程压缩到 10 分钟跑完，就已经够格作为第一轮正式交付。</p>
+<p>挑第一个动手需求时，拿以下四个硬条件逐条过筛：</p>
+<ol><li><strong>足够具体</strong>：三分钟内能用大白话讲清楚输入什么表格、中间怎么核对、最终吐出什么文件。</li><li><strong>独立完整</strong>：交付当天就能直接投产，不需要苦等另外五个配套模块完工。</li><li><strong>体感差异剧烈</strong>：操作员上手第一天就能直观感受到少点十几次鼠标、少熬一小时夜。</li><li><strong>极少外部依赖</strong>：不需要协调三个部门同步改审批制度，也不指望十年老系统配合开发新接口。</li></ol>
+<p>凡是要求多个部门同时调整流程、多个老旧系统同步开放接口的需求，账面价值再诱人，也绝不能当成第一枪。</p>
+<hr>
+<h2>二、一张表拆透：失败的大包大揽 vs 能收尾款的垂直切片工程</h2>
+<p>很多技术团队为了证明水平高，喜欢在首期项目里堆砌复杂多智能体和全自动图纸解析，结果把简单交付拖成无底洞。我把现场验证过的工程选型与踩坑做法整理成了下面这张对比表：</p>
+<div class="table-wrap"><table><thead><tr><th>工程环节 / 决策点</th><th>容易烂尾的炫技做法</th><th>能稳定收尾款的实战做法</th><th>现场交付结果差异</th></tr></thead><tbody><tr><td><strong>首期交付边界</strong></td><td>铺开 10 个模块做半成品，等三个月集中上线</td><td><strong>垂直切片</strong>：单条链路从入口到输出一次跑通</td><td>当天可用，靠连续发生的省时事实推进二期</td></tr><tr><td><strong>老旧系统与复杂解析</strong></td><td>硬啃无 API 老 ERP，强写三维图与乱表自动解析</td><td>老系统没接口就绕开不碰，低频怪表保留人工录入</td><td>省下几十万试错费，按期把可用工具交出去</td></tr><tr><td><strong>工业知识库（RAG）</strong></td><td>几十份新老 PDF 直接切块混塞进同一个向量库</td><td><strong>向量检索前先跑 SQL / 业务元数据硬过滤</strong></td><td>彻底物理隔离新老型号文档，杜绝张冠李戴</td></tr><tr><td><strong>工作流与 Agent 分工</strong></td><td>全程交给大模型自由规划步骤与调用外部工具</td><td><strong>80% 主干用条件分支框死</strong>，仅单点挂轻量 Agent</td><td>流程确定可控，不会半夜失控乱改业务数据</td></tr><tr><td><strong>扩张升级节奏</strong></td><td>第一版刚跑通小工具，第二周就盲目承诺全集团推广</td><td><strong>渐进超负荷</strong>：单链路 → 加真实权限 → 再谈跨系统审计</td><td>每升一级单独排掉新增的数据与组织暗雷</td></tr></tbody></table></div>
+<p>表格里第三行「工业知识库硬过滤」是制造业最容易出事故的红线。之前复盘过一家设备厂的反面案例：技术员把几十本不同年份的说明书一股脑切块丢进向量数据库。车间工人搜“老款 A1 型号清洗步骤”，向量模型觉得语义高度接近，直接把“最新款 A3 维护规程”召回拼成答案，工人照着操作差点当场损坏产线设备。</p>
+<p>在工业和严肃商业场景里，绝对不能直接裸调向量相似度。检索动作触发前，必须先用设备型号、生效年份、部门归属等元数据跑一遍 SQL 硬过滤，在底层把不兼容的切片彻底隔离开，再让模型在干净子集里提炼答案。</p>
+<p>同样，在驻场推进节奏上，我们也严格卡死四道质量门禁：先做<strong>方案共建</strong>（让一线主管参与改方案，他改过的方案他才会护着推），再做<strong>原型验证</strong>（半成品尽早拉出来见真实数据），接着抓<strong>交付运营</strong>（盯住员工每天实际在用哪几个按钮、跳过哪几个步骤，记录真实的流程缩短量），最后才做<strong>协同移交</strong>，门禁不过绝不盲目叠新功能。</p>
+<hr>
+<h2>三、AI 编程能加速出小样，但省不掉工程底座</h2>
+<p>现在用 Codex 这类 AI 编程工具做原型极快：业务主管口述一遍审单逻辑，驻场工程师半天就能搓出可点击演示的交互小样，比来回写几十页需求文档高效太多。</p>
+<p>但演示小样跑通，离长期稳定运行还差着整套工程纪律：客户要求数据不出机房就老老实实做本地化部署；选模型不看发布会参数榜单，直接拿客户现场固定的 20 道真题和脏表格实测，跑不过就换方案，换完还达不到预期就坦诚告知客户“现阶段技术做不到”，绝不硬撑。能用最笨、最确定的规则分支把活交出去，就是对甲方预算最大的负责。</p>
+<hr>
+<h2>四、常见问题快问快答（FAQ）</h2>
+<p><strong>Q1：首期只切这么窄的一个小点，老板会不会觉得太简单、不值得立项付钱？</strong> 老板最怕投几十万等半年连个水花都看不见，从不会嫌弃切口精准。只要这个窄切片对准的是高频出血点——比如把每天耗时两小时的报价核对压到十分钟、把人工漏审率直接拦下来——第一周就能算出实打实省下的工时与错单赔款。第一个“主题”站稳了，后面顺着同一条价值主线加权限、扩部门，预算审批反而一路绿灯。</p>
+<p><strong>Q2：我们公司的历史产品手册和合同模板有上千份，做知识库时怎么防止 AI 把老政策当新政策乱答？</strong> 千万别把上千份文档直接拖进通用知识库切块。入库前先给每份文件打上硬标签（适用产品型号、生效日期、废止状态、可查阅岗位），在员工提问的瞬间，系统底层先用 SQL 条件语句把已废止和非本型号的文档全部剔除，只允许大模型在唯一生效的那几页资料里找依据。</p>
+<p><strong>Q3：现在大家都在讲全自动多智能体（Agent），为什么你们做企业交付反而强调 80% 用死板的条件分支？</strong> 企业日常业务要的是每次执行结果一致、出问题能立刻查出卡在哪一步，这恰恰是自由发挥的大模型最薄弱的地方。用确定性的条件判断把 80% 的标准流转锁死，只在“客户发来一段乱七八糟的语音或非标询盘需要提取意图”这种模糊节点挂一个轻量 Agent，系统既稳又能按期验收结款。</p>
+<hr>
+<p><em>本文整理自 Loop AI｜FDE现场日记（QS前20本硕 · 前私企咨询顾问 · 企业AI小切口落地与知识库工程实战记录）。</em></p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小团队做 AI 交付为什么总亏本？把“手搓改需求”变成稳收 4 笔钱的标准化循环｜融生道｜FDE现场日记</title>
+  <meta name="description" content="结合《FDE从第一单到5300万》美程在线实战复盘（收3万调研费、拒400多万26部门全包大单、只切OTA派单1个切口从30分钟压到1分钟、转化率涨33.7%）与《循环工程14步路线图》4条件+5门禁，拆解中小团队如何靠现成大模型与开源工具把手工外包做成稳收4笔钱、可复制同行的标准化产品。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾, AI创业, FDE, 商业思维, 接单干货">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-08-ai-4-2cb000.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="小团队做 AI 交付为什么总亏本？把“手搓改需求”变成稳收 4 笔钱的标准化循环">
+  <meta property="og:description" content="结合《FDE从第一单到5300万》美程在线实战复盘（收3万调研费、拒400多万26部门全包大单、只切OTA派单1个切口从30分钟压到1分钟、转化率涨33.7%）与《循环工程14步路线图》4条件+5门禁，拆解中小团队如何靠现成大模型与开源工具把手工外包做成稳收4笔钱、可复制同行的标准化产品。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "小团队做 AI 交付为什么总亏本？把“手搓改需求”变成稳收 4 笔钱的标准化循环",
+      "description": "结合《FDE从第一单到5300万》美程在线实战复盘（收3万调研费、拒400多万26部门全包大单、只切OTA派单1个切口从30分钟压到1分钟、转化率涨33.7%）与《循环工程14步路线图》4条件+5门禁，拆解中小团队如何靠现成大模型与开源工具把手工外包做成稳收4笔钱、可复制同行的标准化产品。",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-07",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾",
+        "AI创业",
+        "FDE",
+        "商业思维",
+        "接单干货"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-08-ai-4-2cb000.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-08</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span><span class="tag">AI创业</span><span class="tag">FDE</span>
+        </div>
+        <h1>小团队做 AI 交付为什么总亏本？把“手搓改需求”变成稳收 4 笔钱的标准化循环</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>结合《FDE从第一单到5300万》美程在线实战复盘（收3万调研费、拒400多万26部门全包大单、只切OTA派单1个切口从30分钟压到1分钟、转化率涨33.7%）与《循环工程14步路线图》4条件+5门禁，拆解中小团队如何靠现成大模型与开源工具把手工外包做成稳收4笔钱、可复制同行的标准化产品。</div>
+        
+      </header>
+      <p>很多小团队做企业 AI 交付，表面上接了几万块项目，干完一算账却发现人天和算力全倒贴：客户今天加一个报表字段，明天改一套话术模板，技术人员天天在群里当免费客服，改到最后双方都烦。</p>
+<p>问题不在你不够努力，而在你把交付做成了<strong>“一次一议的手搓外包”</strong>，既没砍掉必亏需求，也没把现场干活的步骤沉淀成可自动检查、能复制给同行的标准化循环。</p>
+<hr>
+<h2>一、从 3 万调研破冰到拒掉 400 万大单：先算清“不做什么”</h2>
+<p>在《FDE 从第一单到 5300 万》的真实复盘里，中科盈腾团队接触第一家大客户新疆美程在线（400 多人、年营收 6 亿多、内部分 26 个部门、日均进出账 2000 多笔）时，做了两件反直觉的事：</p>
+<ol><li><strong>先收 3 万调研费才进场（防白嫖定律）</strong>：进场第一周不急着写代码，先要工牌门禁和内部职务，蹲到楼梯间和业务工位上看真实剪贴板流程，弄清哪些问题每天都在丢钱；</li><li><strong>客户开价 400 多万要 26 个部门全包，团队当场拒绝</strong>：因为一旦接下跨三四个部门、全盘推倒重做的单子，哪怕 100 个场景里有 10 个效果不够杠杠的，老板就会觉得整个项目不及格。</li></ol>
+<p>他们团队在立项时直接砍掉三类必亏诉求：</p>
+<ul><li><strong>低频偶发的不做</strong>：比如一个月只对两次账、每次省一小时的活，老板根本看不出收益；</li><li><strong>跨三四个部门扯皮的不做</strong>：只要有一个部门负责人不配合，整条流程就会卡死；</li><li><strong>容错率为零的算钱判责岗不做</strong>：比如直接让 AI 替代自动打款或百分百兜底合同终审。</li></ul>
+<p>最后他们只切了一个每天都在发生的痛点——<strong>OTA 派单出方案</strong>：以前 2 个员工挂完电话手拼方案要 30 分钟，发出时客资早被第二家、第三家抢走了；用 1000 多条过往真实项目数据配一套前台表单，挂电话后 <strong>1 分钟出方案</strong>，整体转化率提升了 <strong>33.7%</strong>。看到真金白银的效果后，客户才一个部门一个部门往外扩，最终在 2026 年成立了合资公司（注：美程一期合同具体金额与原转化率基线原文未披露，后期滚到 5300 多万的体量主要来自蒙牛集团多事业部复购，不混算到单客户身上）。</p>
+<hr>
+<h2>二、为什么很多“AI 自动交付循环”越跑越亏？过一遍 4 个条件和 5 条门禁</h2>
+<p>把人工手搓改造成标准化产品，本质上是把“人每次盯着 AI 敲指令”，升级成“一套自带质检门禁的自动运行循环”。但并不是所有活都值得做成自动化循环，必须先过《循环工程 14 步路线图》里的 <strong>4 个准入条件</strong>：</p>
+<ol><li><strong>任务必须高频重复</strong>：至少每周都会反复发生，搭一次流程的成本才能被多次运行摊薄；</li><li><strong>检查必须能自动判定</strong>：测试集、字段核对、格式校验必须由脚本或规则自动把关，如果每次还要人工逐字看一遍，就等于没省事；</li><li><strong>算力和调用预算算得过账</strong>：如果跑一遍流程的检查、重试成本比省下来的人工还贵，宁可单次人工处理；</li><li><strong>工具与状态留痕齐全</strong>：上一次做到哪一步、哪条规则报错了，必须写进独立状态文件里，避免每次重新从零摸索。</li></ol>
+<p>落地执行时，一定要守住 <strong>5 条防亏门禁</strong>，否则就会掉进“自己给自己批作业、看起来完成其实全错”的假闭环：</p>
+<ul><li>至少每周触发一次的刚需任务才立项；</li><li>用客观核对单把关（过或不过），拒绝“感觉差不多”；</li><li>让工具自己先跑一遍核对环境再交付；</li><li>死卡算力预算、单次重试次数和运行时间上限，防止后台空转烧钱；</li><li>涉及发对外消息、改价格库、改权限或上线变更前，必须保留<strong>人工终审签字</strong>。</li></ul>
+<p>一旦发现返工修改率太高（比如交付改动接受率低于 <strong>50%</strong>），就说明循环根本没省出人工，必须立刻叫停修规则。</p>
+<hr>
+<h2>三、靠现成工具搭“标准化交付包”，稳收 4 笔钱并复制同行</h2>
+<p>对中小交付团队来说，真正赚钱的结构不是从零研发大模型，而是用<strong>现成大模型 + 开源工具 + 行业规则包</strong>，围绕一个高频场景稳收 4 笔钱：</p>
+<div class="table-wrap"><table><thead><tr><th>收费阶段</th><th>收费名目</th><th>解决什么问题</th><th>怎么防止无底洞</th></tr></thead><tbody><tr><td><strong>第 1 笔</strong></td><td><strong>首期调研与系统部署费</strong></td><td>驻场摸清真流程，把现成工具跑进企业环境</td><td>先收调研费筛选诚意客户，拒绝免费写方案</td></tr><tr><td><strong>第 2 笔</strong></td><td><strong>业务规则定制费</strong></td><td>把企业报价规则、红线台账与工作流接好</td><td>只做 1 个高流水切口，签清边界清单</td></tr><tr><td><strong>第 3 笔</strong></td><td><strong>一线员工实操培训费</strong></td><td>教会业务员真正用起来，跑通人机交接</td><td>配齐操作看板与异常转人工规则，不让人背锅</td></tr><tr><td><strong>第 4 笔</strong></td><td><strong>年度维护与更新订阅费</strong></td><td>随新产品、新政策定期更新资料库与规则</td><td>按年或按季续费，沉淀长期现金流</td></tr></tbody></table></div>
+<p>跑通第一家外贸公司或制造厂后，核心工作流、校验门禁和状态模板已经全部成形；下一单对接同行老板时，只需要替换企业的产品表、报价单和内部规范就能快速上线，把原本几个月的定制工期压成标准交付，毛利率才会真正拉开差距。</p>
+<hr>
+<p><strong>核验与边界说明</strong>：本文案例数据核自《FDE 从第一单到 5300 万》（2026-11-07 分享整理稿）及《循环工程：从提示词操作员到循环设计者的 14 步路线图》；美程在线一期具体合同金额与初始转化率绝对值未在公开稿中披露，四笔收费结构为一线 FDE 商业实践归纳模板，具体报价需按项目范围协议确定。</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>老系统不动，把 9 类杂乱单据从 15 分钟压到 3 分钟：不花冤枉钱的“看读填搬”审单工作台｜融生道｜FDE现场日记</title>
+  <meta name="description" content="基于《Datawhale FDE案例100》NO.2实战复盘：面对合同、发票、执照、身份证等9类不标准图像材料与无法改动的原有老系统，FDE将人工操作拆成“看读填搬”嵌入原业务流，经半年正负样本磨合把识别准度从70%多提至约98%，单笔由约15分钟压至3~5分钟，日办件从700~800件提至约1100件，灰色放宽件标红交负责人拍板并转人工终审。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾, 自动化办公, 制造业提效, 工作流">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-08-9-3-1b89f6.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="老系统不动，把 9 类杂乱单据从 15 分钟压到 3 分钟：不花冤枉钱的“看读填搬”审单工作台">
+  <meta property="og:description" content="基于《Datawhale FDE案例100》NO.2实战复盘：面对合同、发票、执照、身份证等9类不标准图像材料与无法改动的原有老系统，FDE将人工操作拆成“看读填搬”嵌入原业务流，经半年正负样本磨合把识别准度从70%多提至约98%，单笔由约15分钟压至3~5分钟，日办件从700~800件提至约1100件，灰色放宽件标红交负责人拍板并转人工终审。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "老系统不动，把 9 类杂乱单据从 15 分钟压到 3 分钟：不花冤枉钱的“看读填搬”审单工作台",
+      "description": "基于《Datawhale FDE案例100》NO.2实战复盘：面对合同、发票、执照、身份证等9类不标准图像材料与无法改动的原有老系统，FDE将人工操作拆成“看读填搬”嵌入原业务流，经半年正负样本磨合把识别准度从70%多提至约98%，单笔由约15分钟压至3~5分钟，日办件从700~800件提至约1100件，灰色放宽件标红交负责人拍板并转人工终审。",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-07",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾",
+        "自动化办公",
+        "制造业提效",
+        "工作流"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-08-9-3-1b89f6.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-08</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span><span class="tag">自动化办公</span><span class="tag">制造业提效</span>
+        </div>
+        <h1>老系统不动，把 9 类杂乱单据从 15 分钟压到 3 分钟：不花冤枉钱的“看读填搬”审单工作台</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>基于《Datawhale FDE案例100》NO.2实战复盘：面对合同、发票、执照、身份证等9类不标准图像材料与无法改动的原有老系统，FDE将人工操作拆成“看读填搬”嵌入原业务流，经半年正负样本磨合把识别准度从70%多提至约98%，单笔由约15分钟压至3~5分钟，日办件从700~800件提至约1100件，灰色放宽件标红交负责人拍板并转人工终审。</div>
+        
+      </header>
+      <blockquote><p><strong>来源与事实边界声明</strong>：本文实战案例与核心数据核验自《Datawhale FDE案例100》NO.2《从人工审材料到自动化办件：FDE用AI提升车管所网办效率》（第 14–23 页）。原案例覆盖 9 类图像材料（合同、发票、营业执照、身份证复印件等），经过约半年真实异常样本迭代，识别率从 70% 多提升至约 98%，单笔全流程审核由约 15 分钟缩短至 3~5 分钟，日均办件量由约 700~800 件提升至约 1100 件；未披露具体地市与项目合同金额，本文严格遵循原披露边界，不做虚构。</p></blockquote>
+<p>很多传统企业老板一听“上 AI 审单”，第一反应都是摆手：公司这套用了十年的老业务系统不能动，还要对接上级或客户的外部系统，一旦推倒重来既花钱又怕业务停摆。</p>
+<p>但另一边，前台每天堆着几百上千份合同、发票、营业执照和身份证照片，全靠员工用肉眼一张张核对，再在两个系统之间来回复制粘贴。一单业务耗掉 <strong>15 分钟</strong>，只要人手稍微紧一点，整个后台立刻卡死。</p>
+<p>其实不用推翻老系统。一线现场早就验证过一套更稳的改法：<strong>把人工审核动作拆成“看、读、填、搬”四步，套进原有流程里</strong>。</p>
+<h2>一、为什么买现成通用工具一进现场就失灵？</h2>
+<p>实验室演示里的样张都是高清扫描件，可真正到了业务现场，群众和客户交上来的材料五花八门：</p>
+<ul><li>身份证拍照只拍了国徽那一面，或者边缘斜着截掉一半；</li><li>各类金融抵押合同为了省纸，把密密麻麻的条款缩印在一页纸上；</li><li>翻拍的复印件、反光的发票，字体糊成一团。</li></ul>
+<p>这个一线项目前后覆盖了 <strong>9 类非标材料</strong>（合同、发票、营业执照、身份证复印件等）。靠现成接口拿来直接用根本扛不住，团队把真实业务中遇到的奇葩错图、反光件不断拿回来补充正负样本、打磨了大约半年，才把识别准度从 <strong>70% 多一路拉到 98% 左右</strong>。</p>
+<h2>二、“看、读、填、搬”工作台怎么不动老系统直接跑起来？</h2>
+<p>很多 AI 项目失败，是因为团队在员工面前多加了一个独立网页——机器识别完弹出一堆字，还得员工自己复制粘贴回老系统。真正能留下来用的工作台，必须嵌回原来的流程里：</p>
+<ol><li><strong>看与读（识图+抽取关键字段）</strong>：先用视觉识别和文字读取把材料分类，再针对格式千奇百怪的合同补充语义抽取关键条款，碰到缺页或糊图直接标红截停，绝不瞎填；</li><li><strong>填与搬（自动跨系统搬运）</strong>：审核过关的常规单据，不用员工再敲一遍键盘，直接按规则自动填入老系统并流转进部委或上级统一平台；</li><li><strong>把“人工私下放宽尺度”摊在台面上</strong>：系统一跑起来，最先暴露的往往不是技术问题，而是过去人工审核时存在一定程度的“私下放宽”。哪些边缘材料到底放不放、按不同尺度每天能办多少件，技术团队绝不代拍板，而是把客观数据摆到负责人桌面上做决策，异常件全部自动转人工终审。</li></ol>
+<h2>三、算笔明白账：不加人反提效，还能长出二期三期</h2>
+<p>这套工作台跑顺之后，现场算出来的硬账非常直观：</p>
+<ul><li><strong>单件处理时间</strong>：从原来的 <strong>15 分钟</strong> 压缩到 <strong>3~5 分钟</strong>；</li><li><strong>日均办件产能</strong>：从原来的 <strong>700~800 件</strong> 提升至 <strong>1100 件左右</strong>；</li><li><strong>人力结构变化</strong>：在人员不增加甚至有所精简的前提下稳住了业务量，原本被困在后台盯图片、敲键盘的员工，腾出手去接现场咨询与复杂异常件复核。</li></ul>
+<p>对传统老板和想接企业单的团队来说，这个案例最值钱的启示只有一句话：<strong>别只卖一个“能认字的小网页”，要把识图、核对、填表和异常处理嵌进客户现有的老系统流水线里</strong>。当客户第一件事真正省出了人力和产能，后续二期、三期合作才会水到渠成。</p>
+<hr>
+<h3>平台适配标题与发布文案矩阵</h3>
+<h4>小红书（3 个候选标题，≤20 字）</h4>
+<ol><li>不换老系统！9类单据15分钟压到3分钟</li><li>别再人工复制粘贴！看读填搬自动审单</li><li>从70%磨到98%：传统审单AI怎么落地</li></ol>
+<h4>微信公众号 <code>融生道</code>（3 个候选标题）</h4>
+<ol><li>老系统一点没改，单据审核从 15 分钟压到 3 分钟：看一线“看读填搬”工作台怎么落地</li><li>别信实验室 99% 演示！真实单据全是歪斜复印件，半年磨出 98% 准度并日办 1100 件</li><li>AI 审单最怕多开一个网页让员工复制粘贴！嵌入老系统的四步闭环与人工灰区边界</li></ol>
+<h4>抖音（≤30 字）</h4>
+<ul><li><strong>标题</strong>：老系统不动！9类杂乱单据15分钟压到3分钟工作台</li><li><strong>Tags</strong>：<code>#企业AI落地</code> <code>#自动化办公</code> <code>#制造业提效</code> <code>#工作流</code> <code>#FDE现场日记</code></li></ul>
+<h4>微信视频号（≤16 字短标题 + 稳重简介）</h4>
+<ul><li><strong>短标题</strong>：不换老系统：审单15分压到3分</li><li><strong>简介</strong>：合同、发票、执照跨老系统人工复制搬运，一单耗15分钟怎么破？拆解一线真实改造：把动作拆成“看读填搬”嵌入原系统，9类杂乱单据经真实样本迭代到98%准度，单件压至3~5分钟、日办提至1100件，灰色放宽件标红交人拍板，异常件转人工终审。</li></ul>
+<h4>B站（干货拆解向）</h4>
+<ul><li><strong>标题</strong>：老系统不能改，9类杂乱单据如何从15分钟压到3分钟？“看读填搬”自动审单工作台拆解</li></ul>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

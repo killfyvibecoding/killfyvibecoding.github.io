@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>企业定制 AI 报价从 2 万到 30 万差在哪？拆解人机兜底边界与 SOW 十条铁律｜融生道｜FDE现场日记</title>
+  <meta name="description" content="企业 AI 项目别按程序员人天算账砍价。2–3 万买的是调通用接口的演示玩具；10–15 万买的是部门权限隔离与业务口径；30 万以上买的是“95% 常规单自动放行、5% 异常单强制转人工”的确定性。签单前锁死 SOW 十项与“不做清单”，双方才不会烂尾。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-11-24-ai-sow-46e0e7.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="企业定制 AI 报价从 2 万到 30 万差在哪？拆解人机兜底边界与 SOW 十条铁律">
+  <meta property="og:description" content="企业 AI 项目别按程序员人天算账砍价。2–3 万买的是调通用接口的演示玩具；10–15 万买的是部门权限隔离与业务口径；30 万以上买的是“95% 常规单自动放行、5% 异常单强制转人工”的确定性。签单前锁死 SOW 十项与“不做清单”，双方才不会烂尾。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "企业定制 AI 报价从 2 万到 30 万差在哪？拆解人机兜底边界与 SOW 十条铁律",
+      "description": "企业 AI 项目别按程序员人天算账砍价。2–3 万买的是调通用接口的演示玩具；10–15 万买的是部门权限隔离与业务口径；30 万以上买的是“95% 常规单自动放行、5% 异常单强制转人工”的确定性。签单前锁死 SOW 十项与“不做清单”，双方才不会烂尾。",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-11-24-ai-sow-46e0e7.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "供应商第一次接触就拍胸脯保证“AI 准确率 100%、包干一口价全搞定”，这种能签吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议立刻提高警惕。任何生成式模型在复杂企业数据面前都不存在绝对 100% 零误差，敢在没看贵司真实脏数据前承诺“100% 准确率且低价全包”的团队，要么根本没做过生产级交付，要么准备拿开源模板糊弄完首款就撤场。靠谱的团队一定会先谈测试集基准线和异常转人工兜底机制。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我们预算有限，不想一上来签十几万的合同，有没有风险最低的起步方式？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全可以把活拆开买。第一步只签一个几千元到两三万元的「现场诊断 + 最小样板验证包」，拿你们最头疼的一张报表或 30 个高频客服问题，在一两周内跑出真刀真枪的演示结果和工时节省测算；算清这笔投入半年内能回本，再签第二阶段正式部署合同。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "合同签完跑了一半，业务部门突然发现原有流程漏了一步必须加功能，怎么处理最公允？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "照着 SOW 里的变更三原则透明处理：如果是业务方新增了原本没提的需求，要么补充变更预算，要么从一期列表里拿掉一个次要功能做等量置换，放到二期再做；如果是前置接口或历史数据条件突然不成立，就先暂停对应分支、集中保核心主链路按期上线，千万别让项目陷入无限期拖延。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-11-24</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span>
+        </div>
+        <h1>企业定制 AI 报价从 2 万到 30 万差在哪？拆解人机兜底边界与 SOW 十条铁律</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>企业 AI 项目别按程序员人天算账砍价。2–3 万买的是调通用接口的演示玩具；10–15 万买的是部门权限隔离与业务口径；30 万以上买的是“95% 常规单自动放行、5% 异常单强制转人工”的确定性。签单前锁死 SOW 十项与“不做清单”，双方才不会烂尾。</div>
+        
+      </header>
+      <blockquote><p><strong>核心结论（给没时间看长文的业务负责人）</strong>：企业 AI 项目别按程序员人天算账砍价。2–3 万买的是调通用接口的演示玩具；10–15 万买的是部门权限隔离与业务口径；30 万以上买的是“95% 常规单自动放行、5% 异常单强制转人工”的确定性。签单前锁死 SOW 十项与“不做清单”，双方才不会烂尾。</p></blockquote>
+<hr>
+<h2>一、为什么套用传统软件“按人天报价”，甲乙双方都会亏？</h2>
+<p>很多采购负责人谈 AI 项目时习惯拿传统外包那把尺子量：“两个开发干三周，按人天算顶多三四万，凭什么报十几万？”反过来，不少刚入行的技术小团队也喜欢按“预估工时加二十个点毛利”报价，结果十个项目里有九个做到一半倒贴钱。</p>
+<p>传统软件是确定性逻辑，按钮点下去跳哪个页面写得死死的；AI 工程完全是另一套账本，卡在三个变量上：</p>
+<ol><li><strong>模型输出天生带概率波动</strong>：开发搭好一套工作流只要三星期，但为了治住千奇百怪的真实业务边缘案例，拿着错例账本反复调优往往要磨两三个月。</li><li><strong>算力与接口消耗没法提前囤货</strong>：测试期跑评估集、上线后长文档解析都在实时烧 Token，把无限算力打包进死价格里，用量一涨直接击穿成本线。</li><li><strong>无边界“许愿”最致命</strong>：立项时只写一句“搭建智能客服或自动审单系统”，上线后业务部门今天加个跨表统计、明天要接老旧内网系统，预算不加、工期不变、范围翻倍，最后团队拖垮、项目烂尾。</li></ol>
+<p>健康的定价逻辑只有一条：先算这套系统一年能帮企业省下多少人力损耗或挽回多少风控损失，按年化价值的 10% 左右锚定总价，再用成本加冗余去倒推能不能接；开工定金必须覆盖前期硬成本，算力额度与调优周期全部明牌写进条款。</p>
+<hr>
+<h2>二、一张表看清：企业 AI 交付价值三档（2 万 vs 15 万 vs 30 万+）</h2>
+<p>同样叫“企业 AI 知识库”或“业务自动化工作台”，不同档位的报价到底差在哪些看不见的工程细节上？下面这张一线交付分级表，甲方拿去审供应商、乙方拿去对齐预期都一目了然：</p>
+<div class="table-wrap"><table><thead><tr><th>交付档位与市场区间</th><th>系统实际做到的深度</th><th>异常处理与人机协作机制</th><th>适用企业阶段与验收体感</th></tr></thead><tbody><tr><td><strong>第一档：0–80 分玩具级 Demo</strong>（约 2–3 万）</td><td>塞入现成文档、调通公网大模型接口，常规标准问题能跑通演示</td><td>无兜底红线，遇到超纲或冲突资料照样自信瞎编，全靠人工逐条重审</td><td>仅适合内部技术摸底验证，直接推向真实客户或财务岗极易出事故</td></tr><tr><td><strong>第二档：80–95 分部门业务级</strong>（约 10–15 万）</td><td>打通组织架构、岗位分工、部门权限隔离与固定指标口径，懂什么该讲什么不该讲</td><td>检索带原文页码出处，敏感薪酬与底价按角色自动拦截不越权</td><td>适合年营收数千万企业单部门提效（如 10 人客服/销售团队一年省下 20 多万成本）</td></tr><tr><td><strong>第三档：95–99 分生产兜底级</strong>（30 万以上）</td><td><strong>划清严密的人机边界，交付确定性</strong>：把高风险环节精准剥离并锁入审批流</td><td><strong>95% 标准单免审直通，5% 高危/超纲单强制标红转人工专岗复核</strong></td><td>适合中大型企业核心经营链路，管理层清楚每天只需盯住哪 5% 的异常单</td></tr></tbody></table></div>
+<p>把第三档的“确定性兜底”拆到具体场景里非常直观：</p>
+<ul><li><strong>客服与售前询盘</strong>：100 个客户提问进来，95 个常规规格、售后流程由 AI 秒回且准确率经测试集锁定，连人工抽检都省了；剩下 5 个涉及特殊定制底价、赔偿争议或冷门型号的提问，系统毫秒级识别并挂起转交给老销售接手。</li><li><strong>财务对账与日报归因</strong>：一张二十行的对账单或日报异动表，实测下来模型在其中 18 行固定公式上零失误，唯独在“跨月退货冲抵”和“异动原因归因”这两行容易拿不准，那就把这两行焊死为“待财务/业务人工确认”，员工每天原本耗三小时核全表，现在只需花三分钟核这两行。</li></ul>
+<p>企业掏几十万买下生产级系统，图的就是一套“哪 95% 可以闭眼放行、哪 5% 必须由专人把关”的清晰制度，绝非单纯买个聊天框。</p>
+<hr>
+<h2>三、小团队与新客户首次合作：用「SOW 十条铁律」替代口头默契</h2>
+<p>在没有历史信任基础的新客户合作里，我们现在强制推行「小单快收、分期爬坡」铁律：首期单笔金额压在 20 万以内（大企业尽量卡在事业部总经理签字权限内，免去上报集团苦等一个多月）、工期锁死在 1 个月以内，按 <code>4:4:2</code> 或 <code>5:4:1</code> 分里程碑收款，首付款至少覆盖 40% 的刚性开发投入。一期先花两三万把最小闭环跑通收住信任，二期再扩到十万级模块。</p>
+<p>无论单子大小，动工前必须把《工作说明书（SOW）》这十项条款用大白话逐条对齐：</p>
+<ol><li><strong>本期具体交付物清单</strong>（精确到几个页面、哪几张表、什么输出格式）；</li><li><strong>明确不做清单</strong>（例如：本期不改旧 ERP 数据库、不含历史纸质糊件人工录入）；</li><li><strong>甲方必配资源表</strong>（哪些业务表格、测试账号、接口权限、对接人必须在几号前到位）；</li><li><strong>前置停工红线</strong>（甲方关键资料逾期未给时，工期自动顺延）；</li><li><strong>分周里程碑节点</strong>；</li><li><strong>双方共同认可的测试方法</strong>（如抽 50 道真实历史业务题盲测）；</li><li><strong>量化验收通过标准</strong>（命中率、格式一致率、超纲拦截率具体指标）；</li><li><strong>需求变更规则</strong>（新增合同外需求必须加预算或置换删减原范围，底线是“不加钱至少加时间”，绝不用沉默加班硬扛）；</li><li><strong>模型波动与合规风险责任划分</strong>；</li><li><strong>培训、陪跑与免费维护截止边界</strong>（含测试期算力额度上限，超出部分由甲方按实充值）。</li></ol>
+<p>把“我要交付什么、依赖你备好什么、超出范围怎么算账”在进场前摆上台面，反而是保护双方长期合作不翻脸的最好护身符。</p>
+<hr>
+<h2>四、常见问题快问快答（FAQ）</h2>
+<p><strong>Q1：供应商第一次接触就拍胸脯保证“AI 准确率 100%、包干一口价全搞定”，这种能签吗？</strong> 建议立刻提高警惕。任何生成式模型在复杂企业数据面前都不存在绝对 100% 零误差，敢在没看贵司真实脏数据前承诺“100% 准确率且低价全包”的团队，要么根本没做过生产级交付，要么准备拿开源模板糊弄完首款就撤场。靠谱的团队一定会先谈测试集基准线和异常转人工兜底机制。</p>
+<p><strong>Q2：我们预算有限，不想一上来签十几万的合同，有没有风险最低的起步方式？</strong> 完全可以把活拆开买。第一步只签一个几千元到两三万元的「现场诊断 + 最小样板验证包」，拿你们最头疼的一张报表或 30 个高频客服问题，在一两周内跑出真刀真枪的演示结果和工时节省测算；算清这笔投入半年内能回本，再签第二阶段正式部署合同。</p>
+<p><strong>Q3：合同签完跑了一半，业务部门突然发现原有流程漏了一步必须加功能，怎么处理最公允？</strong> 照着 SOW 里的变更三原则透明处理：如果是业务方新增了原本没提的需求，要么补充变更预算，要么从一期列表里拿掉一个次要功能做等量置换，放到二期再做；如果是前置接口或历史数据条件突然不成立，就先暂停对应分支、集中保核心主链路按期上线，千万别让项目陷入无限期拖延。</p>
+<hr>
+<p><em>本文整理自 Loop AI｜FDE现场日记 一线企业AI落地复盘库（企业AI小切口落地与私有知识库防幻觉实战 · QS前20本硕 · 前私企咨询顾问 · 一线FDE前沿部署记录）。</em></p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

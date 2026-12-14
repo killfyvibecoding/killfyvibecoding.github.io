@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>家电厂花 40 万做数据治理却颗粒无收：复盘 17 个企业 AI 翻车现场的止损铁律｜融生道｜FDE现场日记</title>
+  <meta name="description" content="企业 AI 项目亏钱，大多栽在“一上来就洗全厂历史烂账、自建底层研发团队、要求零容错全自动”。动工前先抽 10 份真实文件做付费体检，把脏数据清理单列在合同外，首期只挑已整理好的单点流程做「95% 自动放行 + 5% 人工兜底」，两周算清回本账再扩面。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-11-25-003-40-98eeef.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="家电厂花 40 万做数据治理却颗粒无收：复盘 17 个企业 AI 翻车现场的止损铁律">
+  <meta property="og:description" content="企业 AI 项目亏钱，大多栽在“一上来就洗全厂历史烂账、自建底层研发团队、要求零容错全自动”。动工前先抽 10 份真实文件做付费体检，把脏数据清理单列在合同外，首期只挑已整理好的单点流程做「95% 自动放行 + 5% 人工兜底」，两周算清回本账再扩面。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "家电厂花 40 万做数据治理却颗粒无收：复盘 17 个企业 AI 翻车现场的止损铁律",
+      "description": "企业 AI 项目亏钱，大多栽在“一上来就洗全厂历史烂账、自建底层研发团队、要求零容错全自动”。动工前先抽 10 份真实文件做付费体检，把脏数据清理单列在合同外，首期只挑已整理好的单点流程做「95% 自动放行 + 5% 人工兜底」，两周算清回本账再扩面。",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-11-25-003-40-98eeef.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "我们工厂历史表格确实很乱，不做全盘数据治理怎么上 AI？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "千万别等全厂数据洗干净再启动，那样一年都见不到回头钱。标准做法是“用哪块、洗哪块”：首期只挑一个离营收最近的动作（比如销售报价方案生成或经营日报直出），只整理这一个动作依赖的最近一年历史成交单与现行价格表。两周跑通见效、团队尝到甜头后，再顺着业务流把上下游表格一块块带顺。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "公司在闲鱼或外包平台看到两三千块就能搭个智能体，和几十万的生产级交付差在哪？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "几千块的轻量化配置适合个人写文案、做简单问答演示，里面既没有岗位权限隔离，也没有冲突拦截与错例回溯，一旦喂进印错的旧文档就会一本正经胡说八道。生产级交付买的是业务确定性——包含驻场摸排隐性规则、锁死超纲拒答红线、对接原有报表格式以及上线后的错例账本持续迭代。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么在签合同前判断一家 AI 服务商靠不靠谱？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "看对方敢不敢先接一个几千到两三万元的「付费诊断或最小样板（Pilot）」，以及给你的工作说明书（SOW）里有没有明确列出“哪些情况系统不自动处理、必须转人工”。一上来没看你家真实表格就满口答应“全自动、100% 准确、26 个部门一起改”的团队，直接拉黑就是在帮公司省钱。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">已公开归档</span>
+          <span>发布日期：2026-11-25</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span>
+        </div>
+        <h1>家电厂花 40 万做数据治理却颗粒无收：复盘 17 个企业 AI 翻车现场的止损铁律</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>企业 AI 项目亏钱，大多栽在“一上来就洗全厂历史烂账、自建底层研发团队、要求零容错全自动”。动工前先抽 10 份真实文件做付费体检，把脏数据清理单列在合同外，首期只挑已整理好的单点流程做「95% 自动放行 + 5% 人工兜底」，两周算清回本账再扩面。</div>
+        
+      </header>
+      <blockquote><p><strong>核心结论（给没时间看长文的业务负责人）</strong>：企业 AI 项目亏钱，大多栽在“一上来就洗全厂历史烂账、自建底层研发团队、要求零容错全自动”。动工前先抽 10 份真实文件做付费体检，把脏数据清理单列在合同外，首期只挑已整理好的单点流程做「95% 自动放行 + 5% 人工兜底」，两周算清回本账再扩面。</p></blockquote>
+<hr>
+<h2>一、两个最痛的真实翻车账本：40 万填进烂账坑，200 万买回剪映同款</h2>
+<p>过去一年在一线帮制造厂、消费品和贸易公司做驻场交付，我发现这个行业最贵的学费，全交在了“大干快上”的前三个月。</p>
+<p>第一个现场是一家国内头部家电品牌的代工厂。工厂签了一份 <strong>40 万元</strong> 的 AI 转型合同，外部团队满怀信心带了五六个人驻场。结果进厂第一周打开服务器就傻了眼：历史报表字段各部门乱改、同名物料在三套表里有三套编码、多年前的扫描件连责任人都找不着。五六号人砸进去一个半月工资和差旅费，每天唯一干的事就是帮工厂人工理烂账，一行 AI 业务流都没跑起来。</p>
+<p>算下来光把这堆历史脏数据理顺，人力成本就超过了 40 万合同总额。团队进退两难：合同白纸黑字写着阶段验收节点，撤场算违约；硬着头皮往下洗，就是填不满的无底洞。站在工厂老板的角度更委屈：“我花几十万买新系统我认，你们连个能用的界面都没端出来，先管我要一百万扫垃圾？”</p>
+<p>第二个现场是一家年销售额 <strong>10 亿元</strong> 的卫浴品牌。老板在外面看到数字人演示觉得太震撼，回公司当场拍板启动全集团 AI 战略：自己招技术团队、搭复杂工作流、折腾底层接口微调。半年时间烧掉 <strong>200 万元</strong>，结果市面上的通用剪辑软件一个版本更新就免费上线了同款功能，公司内部员工嫌自研系统难用根本不碰，项目直接停摆。最伤的还不是账面亏掉的 200 万，是管理层从此对业务数字化彻底寒了心。</p>
+<p>再加上某金融机构因为合规要求在本地砸重金自建营销生图系统，搭完发现出图质量根本上不了台面——IT 部门写汇报说“完成转型”，合规部门说“守住红线”，唯独一线业务员默默退回去继续排队找设计师做图。用算法去硬套职责混乱的旧流程，算出来的只会是加速的烂账。</p>
+<hr>
+<h2>二、一张表排雷：企业 AI 高频踩坑场景与驻场止损对照</h2>
+<p>把我们攒下的 17 类真实亏损案例摊开对比，你会发现掉坑的原因高度一致。下面这张对照表，建议业务负责人在签字立项前逐行核对：</p>
+<div class="table-wrap"><table><thead><tr><th>高频踩坑类型</th><th>现场真实亏损还原</th><th>为什么必翻车</th><th>一线驻场止损铁律</th></tr></thead><tbody><tr><td><strong>数据治理黑洞</strong></td><td>家电代工厂签 40 万合同，6 人驻场一个半月全在洗旧账，界面未出先亏本</td><td>把“历史脏数据清理”默认打包进了系统开发费</td><td><strong>先抽 10 份真表体检</strong>：数据清洗单独计费，首期只碰现成干净资料</td></tr><tr><td><strong>自建重型研发团队</strong></td><td>年销 10 亿卫浴品牌招团队调数字人与底层流，6 个月亏 200 万停摆</td><td>中小与传统企业拿高薪养人去重造通用工具的轮子</td><td><strong>直接复用成熟工作台</strong>：预算只花在自家独有业务规则与流程嵌入上</td></tr><tr><td><strong>苛求 100% 零容错</strong></td><td>财务日均 2000 笔打款或严苛审合同要求全自动零失误，上线一错就全盘推翻</td><td>当前大模型在零容错环节做不到绝对满分</td><td><strong>改划人机协作红线</strong>：95 单标准件自动过、5 单高危异常标红转人工</td></tr><tr><td><strong>多造一个独立网页</strong></td><td>搭完通用问答页，员工还得把结果手动复制粘贴回老系统，三个月变僵尸页</td><td>没有砍掉旧步骤，反而给基层增加了切换窗口的负担</td><td><strong>强制做嵌入流程验收</strong>：结果直出原格式表格或嵌进浏览器侧边栏</td></tr><tr><td><strong>无合同免费出全案</strong></td><td>3 人团队熬 3 天给 400 人电商公司写透全套方案，第 4 天对方喊缺钱拿去比价</td><td>公域询盘天然带着比价任务，未付费前零违约成本</td><td><strong>拒绝微信盲猜总价</strong>：诊断、方案、部署拆开收费，先做付费小样验证</td></tr><tr><td><strong>口头定高指标与无限改</strong></td><td>照抄老板口头“下月业绩涨 21%”或任由加需求，2 人干 3 个月被扣款只拿 3.5 万</td><td>没核对历史基线口径，也没在合同里锁死变更边界</td><td><strong>写死基线与不做清单</strong>：核实历史数据定 10% 可行目标，加需求必加预算或工期</td></tr></tbody></table></div>
+<hr>
+<h2>三、动工前必过的 3 道「反常识防火墙」</h2>
+<p>想让投进去的每一分预算都听见回响，立项那周只要守住三条硬规矩就能拦住九成风险：</p>
+<h3>1. 先花小钱做「10 份真表体检」，不碰全厂数据大改造</h3>
+<p>哪怕供应商拍胸脯保证全包，也别信。动工前从一线业务员电脑里随机抽 10 份上周刚跑完的真实表格、合同或客服记录，查清楚三件事：文档有没有唯一生效版本？敏感字段归谁管权限？遇到旧表印错参数谁负责拍板？能直接读现有导出 Excel 或装个轻量浏览器插件解决的事，绝不花 40 万去掀老旧 ERP 的底盘。</p>
+<h3>2. 拒绝“全能单兵”与层层转包，看清团队兜底上限</h3>
+<p>企业 AI 落地从来没法靠招一个程序员单枪匹马搞定——现场工作量里写代码只占四分之一，一半时间在跟旧表格、权限和异常数据死磕，剩下四分之一在跨岗位对齐规则。找外部团队合作时更要问清谁亲自驻场：市面上自称能做驻场交付的一百个团队里，有能力独立跑通 20 万以上生产级项目的寥寥无几。认准做过真实交付闭环、敢把「不做事项」写进合同（SOW）的团队，远比PPT画得漂亮的低价包工头稳当。</p>
+<h3>3. 用「嵌入原工位 + 人机分流」替代空泛的准确率承诺</h3>
+<p>验收那天别听技术团队汇报模型跑分，直接坐到业务员旁边看他怎么干活：原本要花 30 分钟翻三张表拼出来的方案，现在是不是在原界面点一下 1 分钟直出？每天 100 条核对任务里，系统能不能稳稳放行 95 条常规单，同时把 5 条超纲、缺依据或金额冲突的单据精准标红推给主管复核？只要人不用在两个网页之间来回复制粘贴，这套工具就在公司业务线里扎下根了。</p>
+<hr>
+<h2>四、常见问题快问快答（FAQ）</h2>
+<p><strong>Q1：我们工厂历史表格确实很乱，不做全盘数据治理怎么上 AI？</strong> 千万别等全厂数据洗干净再启动，那样一年都见不到回头钱。标准做法是“用哪块、洗哪块”：首期只挑一个离营收最近的动作（比如销售报价方案生成或经营日报直出），只整理这一个动作依赖的最近一年历史成交单与现行价格表。两周跑通见效、团队尝到甜头后，再顺着业务流把上下游表格一块块带顺。</p>
+<p><strong>Q2：公司在闲鱼或外包平台看到两三千块就能搭个智能体，和几十万的生产级交付差在哪？</strong> 几千块的轻量化配置适合个人写文案、做简单问答演示，里面既没有岗位权限隔离，也没有冲突拦截与错例回溯，一旦喂进印错的旧文档就会一本正经胡说八道。生产级交付买的是业务确定性——包含驻场摸排隐性规则、锁死超纲拒答红线、对接原有报表格式以及上线后的错例账本持续迭代。</p>
+<p><strong>Q3：怎么在签合同前判断一家 AI 服务商靠不靠谱？</strong> 看对方敢不敢先接一个几千到两三万元的「付费诊断或最小样板（Pilot）」，以及给你的工作说明书（SOW）里有没有明确列出“哪些情况系统不自动处理、必须转人工”。一上来没看你家真实表格就满口答应“全自动、100% 准确、26 个部门一起改”的团队，直接拉黑就是在帮公司省钱。</p>
+<hr>
+<p><em>本文整理自 Loop AI｜FDE现场日记（QS前20本硕 · 前私企咨询顾问 · 企业AI小切口落地与知识库工程实战记录）。</em></p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工厂工艺手册、维保记录不敢传公网？本地建一张“不串账资料网”，一线还多省 20% 能源｜融生道｜FDE现场日记</title>
+  <meta name="description" content="基于《Hermes+Obsidian+LLM Wiki搭建本地知识库》的本地建网与读写隔离机制，结合《AI-FDE驻场服务全流程作业指南白皮书》样例五（双良混沌服务4万+客户，2025年本地化部署大模型嵌入一线运维，典型项目综合能效提约20%、碳排放降约30%、2025年度服务客户整体能耗降6.6%），拆解制造工厂如何数据不出厂门、防闲聊污染台账、让老师傅维保经验安全落地。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 外贸与制造行业实战, 制造工厂, 节能降耗, 本地部署">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-09-a6e747.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="工厂工艺手册、维保记录不敢传公网？本地建一张“不串账资料网”，一线还多省 20% 能源">
+  <meta property="og:description" content="基于《Hermes+Obsidian+LLM Wiki搭建本地知识库》的本地建网与读写隔离机制，结合《AI-FDE驻场服务全流程作业指南白皮书》样例五（双良混沌服务4万+客户，2025年本地化部署大模型嵌入一线运维，典型项目综合能效提约20%、碳排放降约30%、2025年度服务客户整体能耗降6.6%），拆解制造工厂如何数据不出厂门、防闲聊污染台账、让老师傅维保经验安全落地。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "工厂工艺手册、维保记录不敢传公网？本地建一张“不串账资料网”，一线还多省 20% 能源",
+      "description": "基于《Hermes+Obsidian+LLM Wiki搭建本地知识库》的本地建网与读写隔离机制，结合《AI-FDE驻场服务全流程作业指南白皮书》样例五（双良混沌服务4万+客户，2025年本地化部署大模型嵌入一线运维，典型项目综合能效提约20%、碳排放降约30%、2025年度服务客户整体能耗降6.6%），拆解制造工厂如何数据不出厂门、防闲聊污染台账、让老师傅维保经验安全落地。",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-08",
+      "inLanguage": "zh-CN",
+      "articleSection": "外贸与制造行业实战",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "外贸与制造行业实战",
+        "制造工厂",
+        "节能降耗",
+        "本地部署"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-09-a6e747.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：外贸与制造行业实战 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-09</span>
+          <span>主题：外贸与制造行业实战</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">外贸与制造行业实战</span><span class="tag">制造工厂</span><span class="tag">节能降耗</span>
+        </div>
+        <h1>工厂工艺手册、维保记录不敢传公网？本地建一张“不串账资料网”，一线还多省 20% 能源</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>基于《Hermes+Obsidian+LLM Wiki搭建本地知识库》的本地建网与读写隔离机制，结合《AI-FDE驻场服务全流程作业指南白皮书》样例五（双良混沌服务4万+客户，2025年本地化部署大模型嵌入一线运维，典型项目综合能效提约20%、碳排放降约30%、2025年度服务客户整体能耗降6.6%），拆解制造工厂如何数据不出厂门、防闲聊污染台账、让老师傅维保经验安全落地。</div>
+        
+      </header>
+      <blockquote><p><strong>事实与边界说明</strong>：本文本地资料网架构与读写隔离方法核验自知识库原稿《Hermes+Obsidian+LLM Wiki搭建本地知识库》；制造与工业本地化部署成效核验自《AI-FDE 驻场服务全流程作业指南白皮书》样例五（双良混沌公开案例：服务超 4 万家工业与建筑客户，2025 年完成大模型本地化部署并嵌入一线运维，典型项目综合能效提升约 20%、碳排放下降约 30%、2025 年度服务客户整体能耗下降 6.6%）。</p></blockquote>
+<p>制造工厂老板最头疼的不是买不起 AI 账号，而是两件非常现实的事：</p>
+<p>第一，工艺参数、设备故障记录、锅炉和空调组调度办法，全是厂里多年攒下的家底，<strong>根本不敢上传到公网云盘或陌生聊天软件里</strong>；</p>
+<p>第二，就算把资料丢进普通聊天工具里，每次一提问，它都要从头翻一遍临时拼答案，<strong>既没有记忆又废算力，一遇到换季工况波动照样瞎编</strong>；更怕员工平时闲聊几句，把正式操作台账给写乱了。</p>
+<p>其实把这两条痛点合起来，就一套非常轻量、老板当天就能看懂的改造办法：<strong>数据不出厂门，本地自动连成设备维保网，并且把“入库/查库”和“日常闲聊”彻底隔开。</strong></p>
+<hr>
+<h2>一、为什么“云端散装文档 + 聊天 AI”在工厂不好用？</h2>
+<p>对照《本地知识库搭建实操》里的拆解，普通企业用公网文档工具常见三大硬伤：</p>
+<ol><li><strong>资料之间互相孤立</strong>：设备说明书、停机排查单、老师傅口述经验各自躺在不同文件夹里，查一个故障不知道还牵扯哪台辅机、哪个季节参数；</li><li><strong>每次从零拼答案，浪费钱还不准</strong>：没有沉淀成结构化索引，每次问 AI 都要重读一遍长文档，反应慢、废额度，还容易漏掉关键前置条件；</li><li><strong>数据存在外部服务器上</strong>：一旦遇到敏感工艺或厂商停服，企业核心经验既不安全也带不走。</li></ol>
+<hr>
+<h2>二、制造现场怎么改：本地建网 + 读写严隔离</h2>
+<p>这套本地资料网的思路非常简单，核心就三层分工：</p>
+<div class="table-wrap"><table><thead><tr><th>分层模块</th><th>厂里怎么用（大白话）</th><th>解决什么问题</th></tr></thead><tbody><tr><td><strong>1. 本地原始档案区</strong></td><td>老手册、维修单、能耗记录直接放进厂内电脑/服务器指定文件夹</td><td><strong>数据 100% 留在本地</strong>，绝不上传公网</td></tr><tr><td><strong>2. 自动抽关系建网</strong></td><td>新文档一丢进去，后台自动抽“设备型号、常见故障、应对工艺”，用双向关联串成索引网</td><td>不用人手建目录，查一个故障自动带出上下游联动设备</td></tr><tr><td><strong>3. 读写严格隔离</strong></td><td><strong>只有明确指令“写入/查库”才动公司底账</strong>，日常随便问问题绝不改台账</td><td>防止员工测试或闲聊把正式维保规程污染搞乱</td></tr></tbody></table></div>
+<p>更重要的是，如果再配上本地部署的大模型和跨季节工况校验，省下来的就不止是找资料的时间。</p>
+<hr>
+<h2>三、真实工业标杆案例：本地化部署嵌入一线，能效提升约 20%</h2>
+<p>《AI-FDE 驻场服务全流程作业指南白皮书》样例五记录了<strong>双良混沌</strong>的公开落地实践（覆盖供热、光伏、园区综合能源，服务工业与建筑客户超 <strong>4 万家</strong>）：</p>
+<ul><li><strong>真实难点</strong>：工厂与园区的用能、供热和设备运行工况会随季节与生产排班剧烈波动，单靠通用经验在验收季好看，一到换季就露馅；</li><li><strong>现场改造动作</strong>：先采本地运行数据适配工况，再在 <strong>2025 年完成 DeepSeek 大模型本地化部署</strong>，把设备知识库问答与运维建议直接嵌入一线现场作业，异常情况结合远程诊断及时处置；</li><li><strong>量化成效</strong>：典型项目<strong>综合能效提升约 20%，碳排放下降约 30%</strong>；2025 年度所服务客户<strong>整体能耗下降 6.6%、二氧化碳减排 9.09%</strong>（某光伏场景绿电自用比例达 94.3%）。</li></ul>
+<hr>
+<h2>四、中小制造厂老板落地这套办法的三条建议</h2>
+<ol><li><strong>先抓最痛的 1 类本地资料起步</strong>：不用全厂大动干戈，先从“设备维保记录 + 季节调机参数”切入，把老师傅常被问的 50 个高频问题放进本地目录；</li><li><strong>定死“只读查询 + 专人入库”权限</strong>：一线工人和新人只准查库，新工艺或改参数入库前必须经老师傅或设备主管确认；</li><li><strong>验证周期至少跨一次换季/换班</strong>：拿实际停机时长和单月电费/能耗账单说话，别只看演示当天顺不顺。</li></ol>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

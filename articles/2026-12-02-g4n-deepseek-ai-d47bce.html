@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>客户现在直接问豆包和DeepSeek找源头工厂，你家排第几？开源本地 AI 获客体检工作台实测｜融生道｜FDE现场日记</title>
+  <meta name="description" content="过去十年，工厂和外贸找客户靠的是买竞价广告、刷 B2B 平台排名；但现在越来越多国内采购和海外买家根本懒得翻十页网页，直接打开 豆包、DeepSeek、ChatGPT、Gemini、Perplexity 问一句：“广东哪家精密五金/注塑/外贸源头厂交期稳、起订量灵活？”如果你的公司连名字都没被 AI 提过一次，订单在流向同行之前，你甚至连上桌报价的机会都没有。更坑的是，市面上已经冒出一堆收费几万块、嘴上喊着“包排 AI 第一”的代运营。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 外贸与制造行业实战">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-02-g4n-deepseek-ai-d47bce.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="客户现在直接问豆包和DeepSeek找源头工厂，你家排第几？开源本地 AI 获客体检工作台实测">
+  <meta property="og:description" content="过去十年，工厂和外贸找客户靠的是买竞价广告、刷 B2B 平台排名；但现在越来越多国内采购和海外买家根本懒得翻十页网页，直接打开 豆包、DeepSeek、ChatGPT、Gemini、Perplexity 问一句：“广东哪家精密五金/注塑/外贸源头厂交期稳、起订量灵活？”如果你的公司连名字都没被 AI 提过一次，订单在流向同行之前，你甚至连上桌报价的机会都没有。更坑的是，市面上已经冒出一堆收费几万块、嘴上喊着“包排 AI 第一”的代运营。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "客户现在直接问豆包和DeepSeek找源头工厂，你家排第几？开源本地 AI 获客体检工作台实测",
+      "description": "过去十年，工厂和外贸找客户靠的是买竞价广告、刷 B2B 平台排名；但现在越来越多国内采购和海外买家根本懒得翻十页网页，直接打开 豆包、DeepSeek、ChatGPT、Gemini、Perplexity 问一句：“广东哪家精密五金/注塑/外贸源头厂交期稳、起订量灵活？”如果你的公司连名字都没被 AI 提过一次，订单在流向同行之前，你甚至连上桌报价的机会都没有。更坑的是，市面上已经冒出一堆收费几万块、嘴上喊着“包排 AI 第一”的代运营。",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "inLanguage": "zh-CN",
+      "articleSection": "外贸与制造行业实战",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "外贸与制造行业实战"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-02-g4n-deepseek-ai-d47bce.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "我们是几十人的中小外贸/制造厂，没有专职程序员，能用这套本地工作台吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。GeoLook 是 MIT 开源单机工具，由熟悉部署的 FDE 工程师花半天在公司一台常用办公电脑（macOS 或 Linux）配好环境、配好 Chrome 采样助手和 20 个核心采购问题模板后，日常运营或外贸主管直接打开网页界面就能点按钮测排名、看整改工单和生成标准页面素材。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用这个工具需要把我们公司内部报价底价和客户名单传上去吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全不需要！这里只处理你想让外部客户和 AI 搜索引擎看到的公开产品参数、产能优势、资质认证与行业问答内容；而且工作台所有监测记录和整改工单全存在你本机 work/ 目录，不上传第三方 SaaS 平台，内部商业机密零风险。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "做完官网结构化改造和外部渠道补齐后，多久能看到 AI 推荐变化？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常在公开页面被主流搜索引擎与 AI 抓取更新后的 2～4 周内，就能在定期重跑的前后对比样本里看到提及率与引用份额的真实变化。核心不是一次性发几篇稿子，而是借助工单机制把“事实缺口”逐项补齐、持续核验。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：外贸与制造行业实战 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-02</span>
+          <span>主题：外贸与制造行业实战</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">外贸与制造行业实战</span>
+        </div>
+        <h1>客户现在直接问豆包和DeepSeek找源头工厂，你家排第几？开源本地 AI 获客体检工作台实测</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>过去十年，工厂和外贸找客户靠的是买竞价广告、刷 B2B 平台排名；但现在越来越多国内采购和海外买家根本懒得翻十页网页，直接打开 豆包、DeepSeek、ChatGPT、Gemini、Perplexity 问一句：“广东哪家精密五金/注塑/外贸源头厂交期稳、起订量灵活？”如果你的公司连名字都没被 AI 提过一次，订单在流向同行之前，你甚至连上桌报价的机会都没有。更坑的是，市面上已经冒出一堆收费几万块、嘴上喊着“包排 AI 第一”的代运营。</div>
+        
+      </header>
+      <blockquote><p><strong>核心结论（给制造工厂、外贸公司与 B2B 商贸老板）</strong>：过去十年，工厂和外贸找客户靠的是买竞价广告、刷 B2B 平台排名；但现在越来越多国内采购和海外买家根本懒得翻十页网页，直接打开 <strong>豆包、DeepSeek、ChatGPT、Gemini、Perplexity</strong> 问一句：“广东哪家精密五金/注塑/外贸源头厂交期稳、起订量灵活？”如果你的公司连名字都没被 AI 提过一次，订单在流向同行之前，你甚至连上桌报价的机会都没有。更坑的是，市面上已经冒出一堆收费几万块、嘴上喊着“包排 AI 第一”的代运营。其实根本不用当冤大头——用 MIT 开源、能直接装在自己电脑里的本地 AI 获客体检工作台 <strong>GeoLook</strong>，从“多引擎真机摸底 → 官网与外部渠道体检 → 派发整改工单 → 生成 AI 易读产品名片 → 发布后前后对比自动复验”一条龙全在公司本机跑完，数据不出电脑，零平台年费。</p></blockquote>
+<hr>
+<h2>一、竞价广告越来越贵，为什么你家工厂在 AI 问答里“查无此厂”？</h2>
+<p>最近跟珠三角几家做汽配、五金和外贸出口的老板聊天，大家吐槽最集中的一件事就是：<strong>以前投搜索引擎和 B2B 平台，好歹能看到点击和询盘；今年砸同样的钱，有效询盘却掉了一截。</strong></p>
+<p>不是客户不买货了，而是<strong>找供应商的入口变了</strong>。很多采购经理、外贸买手第一步不再是去搜索引擎一条条点广告，而是直接让豆包、DeepSeek 或 ChatGPT 帮自己筛出“3～5 家靠谱的源头厂并列出核心产能、认证和交期特点”。</p>
+<p>这时候，绝大多数传统工厂和外贸公司都会暴露出三个致命盲区：</p>
+<ol><li><strong>官网全是图片海报，AI 根本读不懂</strong>：产品规格、起订量、质检认证全压在设计图里，文字简介写得像空泛的口号，AI 引擎抓过去一片空白；</li><li><strong>外部公开渠道信息断层</strong>：官网说自己主做 A 品类，行业站和老新闻里还停留在五年前的老业务，AI 无法确认你的品牌事实，干脆直接忽略；</li><li><strong>压根不知道自己被谁挤掉了</strong>：同行把真实产能参数、认证标准和交付案例写得清清楚楚，频频被 AI 当作权威出处引用，你却连自己在五大主流 AI 引擎里排第几都没测过。</li></ol>
+<hr>
+<h2>二、别急着交几万块找代运营！开源本地体检工作台怎么一把跑通？</h2>
+<p>市面上一批所谓的“AI 搜索优化代运营”，最常见的套路就是拿几张截屏糊弄老板，既不给原始提问样本，也没有验收标准，收完年费效果全靠嘴说。</p>
+<p>针对这个痛点，开源社区里的 <strong>GeoLook</strong>（MIT 许可证，支持 macOS / Linux 单机本地自托管，所有项目数据全部存在公司本机 <code>work/</code> 目录）把原本玄乎的“AI 搜索优化”做成了一套看得见、可复查的现场工作台，核心跑通四步闭环：</p>
+<div class="table-wrap"><table><thead><tr><th>工作台模块</th><th>传统代运营黑箱做法</th><th>GeoLook 本地开源工作台做法</th><th>工厂/外贸老板看到的真结果</th></tr></thead><tbody><tr><td><strong>1. 排名摸底监测</strong></td><td>口头说“有曝光”，给两张挑过的截图</td><td>一键追踪 <strong>豆包、DeepSeek、ChatGPT、Gemini、Perplexity</strong> 提及率、排名与引用份额，保留<strong>完整样本回放</strong></td><td>客户真这么问的时候，AI 到底推了谁、引用了哪篇文章，回放一清二楚</td></tr><tr><td><strong>2. 病根自动诊断</strong></td><td>笼统让你“多发软文”</td><td>自动体检网站可访问性、内容可读性、可引用性、品牌事实与外部渠道缺口</td><td>精准定位是官网挡住了抓取，还是参数缺项、外部出处空白</td></tr><tr><td><strong>3. 整改工单与资产生成</strong></td><td>没分工、没验收，做完石沉大海</td><td>自动生成带<strong>负责人、优先级、验收标准与风险等级</strong>的执行工单，并一键输出 <code>llms.txt</code>、结构化参数卡片（JSON-LD）与标准 HTML 片段</td><td>运营和建站人员照单施工，把真实产能/认证/交期变成 AI 秒懂的产品名片</td></tr><tr><td><strong>4. 发布验证与掉榜重开</strong></td><td>收完钱就不管后续波动</td><td>发布后自动跑前后对比验证；一旦某引擎排名回落，系统<strong>自动回归重开工单</strong></td><td>不是一锤子买卖，定期本地重跑盯紧排名，一个工作台还能切多个品牌</td></tr></tbody></table></div>
+<p>特别务实的一点是：它基于 Python 3.9+ 本地运行，<strong>哪怕公司暂时不想买各家引擎 API Key，也照样可以用它的手动采样、Chrome 采样助手、页面抓取、缺口审计、工单管理和结构化资产生成功能</strong>，零门槛就能先给自家工厂做一次全面体检。</p>
+<hr>
+<h2>三、传统工厂与外贸公司落地 AI 获客，守住这 3 条防坑铁律</h2>
+<h3>1. 先用真实买家口吻做本地摸底，绝不听口头汇报</h3>
+<p>把业务员平时最常被问到的 20 个采购真问题整理出来（例如“华东哪家厂能做小批量非标不锈钢件、支持 7 天打样”），放进工作台跑一轮五引擎样本回放，先看清真实提及率和竞争对手被引用了哪些页面。</p>
+<h3>2. 把“真产能、真认证、真交期”做成 AI 易读结构化页面</h3>
+<p>生成式引擎极度偏爱<strong>事实清晰、参数具体、结构规整</strong>的公开资料。把官网上藏在图片里的产品规格、检测报告编号、最小起订量、出口合规资质、交期范围整理成清晰文字，配合工作台生成的 <code>llms.txt</code> 与结构化参数片段挂上官网，并同步补齐知乎、行业专栏等外部公开权威渠道的缺口。</p>
+<h3>3. 远离“包排第一”黑帽刷量，用前后对比工单持续复测</h3>
+<p>任何声称能靠批量垃圾水文“包排 AI 第一”的服务都是割韭菜——主流引擎会定期更新信源权重，低质堆砌很快失效甚至被降权。老老实实每两周在本地工作台重跑一次验证，哪个问题掉了引用，工单自动重开补证据，这才是最稳的长期获客资产。</p>
+<hr>
+<h2>四、老板最常问的 3 个问题（FAQ）</h2>
+<p><strong>Q1：我们是几十人的中小外贸/制造厂，没有专职程序员，能用这套本地工作台吗？</strong> 可以。GeoLook 是 MIT 开源单机工具，由熟悉部署的 FDE 工程师花半天在公司一台常用办公电脑（macOS 或 Linux）配好环境、配好 Chrome 采样助手和 20 个核心采购问题模板后，日常运营或外贸主管直接打开网页界面就能点按钮测排名、看整改工单和生成标准页面素材。</p>
+<p><strong>Q2：用这个工具需要把我们公司内部报价底价和客户名单传上去吗？</strong> 完全不需要！这里只处理你想让外部客户和 AI 搜索引擎看到的<strong>公开产品参数、产能优势、资质认证与行业问答内容</strong>；而且工作台所有监测记录和整改工单全存在你本机 <code>work/</code> 目录，不上传第三方 SaaS 平台，内部商业机密零风险。</p>
+<p><strong>Q3：做完官网结构化改造和外部渠道补齐后，多久能看到 AI 推荐变化？</strong> 通常在公开页面被主流搜索引擎与 AI 抓取更新后的 2～4 周内，就能在定期重跑的前后对比样本里看到提及率与引用份额的真实变化。核心不是一次性发几篇稿子，而是借助工单机制把“事实缺口”逐项补齐、持续核验。</p>
+<hr>
+<p><em>本文整理自 </em><em>Loop AI｜FDE现场日记</em><em>（QS前20本硕 · 前私企咨询顾问 · 专注传统企业 AI 小切口现场改造与商业落地实战）。想要《GeoLook 开源本地 AI 获客体检工作台部署清单与 20 题采购自查模板》，评论或私信回复「体检」直接发你。</em></p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

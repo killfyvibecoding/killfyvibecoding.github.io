@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>不换老 ERP，把按天对单写周报压到分钟级：防 AI 漏报瞎编与外挂读数工作台实战｜融生道｜FDE现场日记</title>
+  <meta name="description" content="结合奇点研究社三款AI周报实测、《Datawhale FDE案例100》NO.16与三花控股/吉利汽车外挂读屏实证，拆解传统企业如何不改旧ERP代码，用固定业务组件与外挂读数工作台把按天对单写周报压到分钟级，并彻底防住AI漏报“无异常”和口径漂移。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 老ERP与对单工作台, 传统企业转型, AI落地, 财务运营提效, 老ERP改造">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-10-erp-ai-1ec749.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="不换老 ERP，把按天对单写周报压到分钟级：防 AI 漏报瞎编与外挂读数工作台实战">
+  <meta property="og:description" content="结合奇点研究社三款AI周报实测、《Datawhale FDE案例100》NO.16与三花控股/吉利汽车外挂读屏实证，拆解传统企业如何不改旧ERP代码，用固定业务组件与外挂读数工作台把按天对单写周报压到分钟级，并彻底防住AI漏报“无异常”和口径漂移。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "不换老 ERP，把按天对单写周报压到分钟级：防 AI 漏报瞎编与外挂读数工作台实战",
+      "description": "结合奇点研究社三款AI周报实测、《Datawhale FDE案例100》NO.16与三花控股/吉利汽车外挂读屏实证，拆解传统企业如何不改旧ERP代码，用固定业务组件与外挂读数工作台把按天对单写周报压到分钟级，并彻底防住AI漏报“无异常”和口径漂移。",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-09",
+      "inLanguage": "zh-CN",
+      "articleSection": "老ERP与对单工作台",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "老ERP与对单工作台",
+        "传统企业转型",
+        "AI落地",
+        "财务运营提效",
+        "老ERP改造"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-10-erp-ai-1ec749.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：老ERP与对单工作台 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-10</span>
+          <span>主题：老ERP与对单工作台</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">老ERP与对单工作台</span><span class="tag">传统企业转型</span><span class="tag">AI落地</span>
+        </div>
+        <h1>不换老 ERP，把按天对单写周报压到分钟级：防 AI 漏报瞎编与外挂读数工作台实战</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>结合奇点研究社三款AI周报实测、《Datawhale FDE案例100》NO.16与三花控股/吉利汽车外挂读屏实证，拆解传统企业如何不改旧ERP代码，用固定业务组件与外挂读数工作台把按天对单写周报压到分钟级，并彻底防住AI漏报“无异常”和口径漂移。</div>
+        
+      </header>
+      <blockquote><p><strong>事实与边界说明</strong>：本文实测与案例数据均整理自公开核验材料，包括奇点研究社《耗时 41 分钟，千问办公押注了怎样的 Agent 未来？》（三款 AI 办公工具同题周报实测）、《Datawhale FDE 案例 100》第 16 号案例（企业取数与报表组件化改造），以及《AI-FDE 驻场服务全流程作业指南白皮书》第 12 章样例四（实在智能与三花控股、吉利汽车外挂读屏落地数据）。文中工作台界面与单据流程为方法论示意，非企业涉密后台实录。</p></blockquote>
+<p>财务和运营主管每周最怕哪种加班？</p>
+<p>两三个人趴在老 ERP 前面写上百行取数脚本，把销售单、回单、退款表拼成经营周报，折腾一整天还怕取错数；狠下心换个普通 AI 帮忙，它 7 分钟就交出漂亮初稿——老板仔细一查却拍了桌子：它没查到几笔回单，顺手就在周报里写了“本周无异常”。</p>
+<p>这一行字，比干得慢要命十倍。</p>
+<p>干得慢，顶多多付点人工；AI 查不到数据却替公司“报平安”，或者同一个问题问两遍给两个数，老板拿着假平安去排产、催款、拍板，亏出来的全是真金白银。</p>
+<p>很多传统企业老板被这种“快而飘”的演示坑过一次，就觉得要么花几十万推翻老 ERP 重做，要么老老实实继续人肉拉表。</p>
+<p>其实根本不用走极端。把三份公开实测和一线落地案例摆在一起看就会明白：<strong>不改旧 ERP 一行代码，把按天对单写周报压到分钟级，还能死死防住 AI 漏报瞎编，靠的不是换更贵的大模型，而是把“查数、核验、出表”做成带规矩的外挂工作台。</strong></p>
+<hr>
+<h2>一、三款 AI 同写一份周报：7 分钟快稿为什么最坑老板？</h2>
+<p>前阵子奇点研究社做过一组盲测：让 WorkBuddy、TRAE Work、千问办公三款 AI 办公工具，同时跑同一份具身智能行业周报，统计一周内的融资、企业动态和技术进展。</p>
+<p>只看速度，差距很夸张：WorkBuddy 用了 7 分钟，TRAE Work 用了 16 分钟，千问办公足足跑了 41 分钟。</p>
+<p>可把三份周报摊开逐条核查，坑全露出来了：</p>
+<div class="table-wrap"><table><thead><tr><th>测试路线</th><th>耗时</th><th>表面观感</th><th>核查后的真实隐患</th></tr></thead><tbody><tr><td><strong>快初稿（WorkBuddy）</strong></td><td>7 分钟</td><td>结构齐整，像能直接开会的初稿</td><td>把“没查到信息”直接推导成“本周无重大动态”，漏掉乐聚机器人 IPO 获深交所受理、它石智航联合创始人入选 MIT TR35</td></tr><tr><td><strong>广撒网（TRAE Work）</strong></td><td>16 分钟</td><td>一口气列出 10 家公司动态</td><td>10 家里 6 家标“未查到可查证新动态”，实查至少 5 家有公开大事（如千寻智能大会演讲、地瓜机器人合作、逐际动力展机），且大量引用二手聚合号而非原始信源</td></tr><tr><td><strong>重核验（千问办公）</strong></td><td>41 分钟</td><td>慢得多，像研究员翻原始凭证</td><td>单一信源主动标“建议进一步核实”；区分发生时间与报道时间；解释收录取舍；末尾交代统计口径和可靠性</td></tr></tbody></table></div>
+<p>测试里还有个细节很戳老板痛点：让千问办公去读钉钉 AI 硬件 A1 录音卡的会议转写，没拿到权限时，它没装懂硬编，而是明确提示“当前无法访问数据”；授权后不仅纠出语音转写错词，碰到拿不准的公司名也标成“疑似转写误差”交给人拍板。</p>
+<p>把这个教训放到企业对单和经营周报上，道理一模一样：<strong>老板不怕 AI 说“这条单据没查到”，最怕 AI 没对上字段，为了交出一份看着完整的漂亮周报，把“没查到回单”直接写成“本周无异常”。</strong></p>
+<hr>
+<h2>二、为什么随手问 AI“哪个班业绩最好”，问两遍答案不一样？</h2>
+<p>就算选了会核验的工具，老板拿聊天框直接喂表格，还是会撞上第二堵墙：口径飘、答案不稳。</p>
+<p>《Datawhale FDE 案例 100》第 16 号案例，就拆解过这家企业的报表烂摊子。改造前，2 到 3 名分析师每天写上百行取数脚本按天出报表，容易取错数；静态看板也没法顺着追问。企业试着套提示词让员工随便问 AI，结果对着同一组数据连问两遍“哪个班业绩最好”，两次给的答案居然不一样——因为自由问答时，模型每次都在临场猜口径、临时拼算式。</p>
+<p>驻场交付团队（FDE）进场后，没去魔改大模型，只干了三件事：</p>
+<ol><li><strong>把“输入—取数处理—结构化输出”拆成固定业务组件</strong>：算金额、扣退款、按班组归集全部写进固定组件，不准模型临场发挥；</li><li><strong>不改员工原有聊天和办公入口</strong>：财务和运营照旧在熟悉窗口发一句指令、接一张表，不用学新软件；</li><li><strong>按天拉表压到分钟级初稿 + 人工终审</strong>：固定组件几分钟跑完脏活，异常项标出来，主管复核签字。</li></ol>
+<p>落地后的硬结果很直白：按天折腾的报表压到了<strong>分钟级</strong>初稿；同一组数据反复问，结果 <strong>100% 稳定一致</strong>。</p>
+<hr>
+<h2>三、老 ERP 动不得、接口要天价，怎么把数读出来？</h2>
+<p>制造和商贸老板常犯嘀咕：厂里用了十年的老 ERP，开个数据接口张嘴就要十几二十万，换不起怎么办？</p>
+<p>看看《AI-FDE 驻场服务全流程作业指南白皮书》第 12 章样例四里实在智能的两笔制造业实证就清楚了。服务<strong>三花控股</strong>和<strong>吉利汽车</strong>时，面对庞大的老旧业务系统，交付方一行旧 ERP 代码都没改，直接通过看懂电脑屏幕的语义理解外挂在老系统外面，像熟练老员工一样跨界面读单、核对、归集：</p>
+<ul><li><strong>三花控股</strong>落地约 <strong>340 个</strong>场景，一年实打实省下约 <strong>20 万工时</strong>；</li><li><strong>吉利汽车</strong>跑通 <strong>6 大流程</strong>，每月处理 <strong>5 万单</strong>，准确率达到 <strong>99.9%</strong>。</li></ul>
+<p>不用停产换系统，也不用被老软件商卡脖子，先把每天耗人工的对单和经营周报挂上外挂工作台，账面立刻算得过来。</p>
+<hr>
+<h2>四、对单周报工作台上线前，必守三条红线</h2>
+<p>无论老板自用还是同行接单，工作台上线前把这三条焊死：</p>
+<ul><li><strong>没查到就标“待查”，绝不写“无异常”</strong>：老系统未加载、缺签收回单或单一来源未核实，强制亮黄灯待人工复核；</li><li><strong>算账口径焊死在固定组件里</strong>：含不含税、扣不扣退单全部固定规则，点开汇总数能反查原始单号，问十遍零漂移；</li><li><strong>外挂只读不乱写，出表留人工终审门</strong>：AI 几分钟干完翻单、比对、标红异常的苦活，正式周报与改账必须由财务或运营主管确认放行。</li></ul>
+<p>传统企业请 AI 进门，要的是省心守钱袋，不是请个爱报喜不报忧的糊涂账房。守住这三条笨规矩，不换老 ERP，一样能把按天熬夜的对单周报稳稳压到分钟级。</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

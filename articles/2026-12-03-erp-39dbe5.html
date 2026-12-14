@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>不换老ERP、不改原文件：1天建好“四格隔离工作台”，自动跑通经营周报与对单冲突拦截｜融生道｜FDE现场日记</title>
+  <meta name="description" content="很多传统制造、外贸和商贸老板一听上 AI 就头大。 第一反应往往是：是不是要把用了十年的老 ERP 推倒重做？是不是又要花几十万找外包重新写接口？ 真不用。 我们在传统企业一线跑下来，发现老板每周五下午最头疼的烂摊子，往往不是缺新系统，而是数据散在四张表里，全靠人肉拼。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 老ERP与对单工作台, 经营周报, ERP改造, 中小企业提效, 工作台">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-03-erp-39dbe5.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="不换老ERP、不改原文件：1天建好“四格隔离工作台”，自动跑通经营周报与对单冲突拦截">
+  <meta property="og:description" content="很多传统制造、外贸和商贸老板一听上 AI 就头大。 第一反应往往是：是不是要把用了十年的老 ERP 推倒重做？是不是又要花几十万找外包重新写接口？ 真不用。 我们在传统企业一线跑下来，发现老板每周五下午最头疼的烂摊子，往往不是缺新系统，而是数据散在四张表里，全靠人肉拼。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "不换老ERP、不改原文件：1天建好“四格隔离工作台”，自动跑通经营周报与对单冲突拦截",
+      "description": "很多传统制造、外贸和商贸老板一听上 AI 就头大。 第一反应往往是：是不是要把用了十年的老 ERP 推倒重做？是不是又要花几十万找外包重新写接口？ 真不用。 我们在传统企业一线跑下来，发现老板每周五下午最头疼的烂摊子，往往不是缺新系统，而是数据散在四张表里，全靠人肉拼。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "articleSection": "老ERP与对单工作台",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "老ERP与对单工作台",
+        "经营周报",
+        "ERP改造",
+        "中小企业提效",
+        "工作台"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-03-erp-39dbe5.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：老ERP与对单工作台 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-03</span>
+          <span>主题：老ERP与对单工作台</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">老ERP与对单工作台</span><span class="tag">经营周报</span><span class="tag">ERP改造</span>
+        </div>
+        <h1>不换老ERP、不改原文件：1天建好“四格隔离工作台”，自动跑通经营周报与对单冲突拦截</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>很多传统制造、外贸和商贸老板一听上 AI 就头大。 第一反应往往是：是不是要把用了十年的老 ERP 推倒重做？是不是又要花几十万找外包重新写接口？ 真不用。 我们在传统企业一线跑下来，发现老板每周五下午最头疼的烂摊子，往往不是缺新系统，而是数据散在四张表里，全靠人肉拼。</div>
+        
+      </header>
+      <p>很多传统制造、外贸和商贸老板一听上 AI 就头大。</p>
+<p>第一反应往往是：是不是要把用了十年的老 ERP 推倒重做？是不是又要花几十万找外包重新写接口？</p>
+<p>真不用。</p>
+<p>我们在传统企业一线跑下来，发现老板每周五下午最头疼的烂摊子，往往不是缺新系统，而是<strong>数据散在四张表里，全靠人肉拼</strong>。</p>
+<p>先算一笔真账。</p>
+<p>每周五下午两点，销售从老 ERP 导出一份订单明细，仓库发来一张 Excel 出库表，财务拉出回款台账，再加一份业务例会录音转写稿。</p>
+<p>四个文件格式全不统一。运营文员加财务两个人凑一起复制、粘贴、核差额，一干就是 4 小时。一年 50 周，光“拼周报 + 对单”就要烧掉 <strong>400 个小时</strong>，按综合人力算，每年 3 万到 5 万元白白耗在机械搬砖上。</p>
+<p>更要命的不是加班费，是<strong>算错账</strong>。旧版返点表没删干净，文员一顺手引用了上季度的老单价；或者某笔货款交期没写，有人凭感觉填了个“0”。周一复盘会上一报数，老板当场拍桌子，业务和财务互相甩锅。</p>
+<p>有人装完桌面 AI 工作台，图省事把整个电脑桌面、下载目录甚至共享盘一股脑甩给 AI，丢下一句：“帮我写份本周经营周报。”</p>
+<p>结果翻车比人工更快：三年前的旧方案、带“最终版_修改2”的过期报价单全被混了进去，AI 分不清哪个作数，甚至直接改写覆盖了原始导出表。</p>
+<p>想让 AI 真在公司里干活又不惹祸，老 ERP 一行代码不用动，1 天只需落地四件事：<strong>建四格隔离工作区、用五段式任务单派活、立下冲突标红拒猜红线、按五层标准验收</strong>。</p>
+<hr>
+<h2>一、别把桌面甩给 AI，先建「四格隔离工作区」</h2>
+<p>给 AI 开放本地文件夹，第一条规矩就是<strong>物理隔离</strong>。无关文件越多，AI 抓错数的概率越高。</p>
+<p>在电脑里建一个独立工作区，固定分成四个格子：</p>
+<pre><code class="language-text">经营周报工作区/
+├── 01-原始资料/    # 只读！放老ERP导出表、出库单、回款表、会议转写稿
+├── 02-中间稿/      # 放清洗过程表与草稿，随时可删可重跑
+├── 03-最终交付/    # 只放新生成的周报、核算表、信息冲突待确认清单
+└── 04-归档/        # 上周确认完的老文件及时移走，绝不留在01格干扰</code></pre>
+<p>两条死规矩必须焊死：</p>
+<ol><li><strong>`01-原始资料` 永远只读，严禁覆盖修改原文件</strong>。不管 AI 跑得好还是跑偏，老 ERP 导出来的底表分毫未动，财务随时能查原账。</li><li><strong>所有新产出必须落进 `03-最终交付`</strong>。每周一先把上周资料移入 <code>04-归档</code>，确保 <code>01-原始资料</code> 里永远只有本周这批干净材料。</li></ol>
+<p>做到这一步，八成“旧表串数”和“毁原件”的低级事故已经堵死。</p>
+<hr>
+<h2>二、扔掉“万能提示词”，用「五段式任务单」派活</h2>
+<p>网上流传的“万能提示词”，拿回公司里十次有九次不好使。因为别人压根不知道你们公司怎么界定“重点客户”，也不知道两张表对不上时该听财务还是听仓库。</p>
+<p>与其背话术，不如直接套用这张<strong>五段式任务单对照表</strong>：</p>
+<div class="table-wrap"><table><thead><tr><th>模块</th><th>踩坑写法（AI 只能瞎猜）</th><th>生产级五段式写法（1天跑通标准）</th></tr></thead><tbody><tr><td><strong>1. 背景</strong></td><td>“帮我整理下周报”</td><td>“周一召开经营复盘会，参会为老板及销/仓/财主管，四份源表格式不统一。”</td></tr><tr><td><strong>2. 目标</strong></td><td>“写得专业一点”</td><td>“汇总各区销售、出库与回款进度，揪出掉队客户与异常差额供管理层决策。”</td></tr><tr><td><strong>3. 输入</strong></td><td>授权整个桌面或共享盘</td><td>“仅读 <code>01-原始资料</code> 内 4 份本周表；金额冲突以《财务回款表》为准并留痕。”</td></tr><tr><td><strong>4. 处理规则</strong></td><td>不设红线，自由发挥</td><td>“按区和产品合并去重；<strong>缺交期或负责人标‘待确认’，严禁当0或猜填；冲突标红单列。</strong>”</td></tr><tr><td><strong>5. 交付标准</strong></td><td>“生成一份报告”</td><td>“在 <code>03-最终交付</code> 输出周报、带公式核算表、冲突待确认清单，数字标明源表行号。”</td></tr></tbody></table></div>
+<p>里面没有任何玄乎词，全是带员工干活的大白话：给什么料、要什么结果、哪条红线不能碰、东西放哪里。</p>
+<hr>
+<h2>三、最值钱的不是“写得顺”，是「冲突标红、缺项拒猜」</h2>
+<p>很多人刚用 AI 时嫌它“多嘴追问”，比如它问：“会议记录没写交期，填哪天？”千万别为了图快随口瞎填。</p>
+<p>在真实生意里，<strong>敢把信息缺口摊在桌面上的 AI，比悄悄编个漂亮假数字的 AI 值钱一百倍。</strong></p>
+<p>规则里必须焊死三条业务红线：</p>
+<ul><li><strong>版本或金额打架，只拦截不拍板</strong>：订单表写单价 128 元，出库表带出旧报价 135 元。不许 AI 私自挑一个写进周报，必须标红丢进《信息冲突待确认清单》，写明两表行号，让主管 30 秒拍板。</li><li><strong>空白字段严禁当成 0</strong>：客户回款日或跟进人没写，绝不能按 0 算成“已违约”，一律标“待确认”。</li><li><strong>不许看图说话编因果</strong>：华东出货涨了、大区刚好换经理，原表没写明原因时，一律标“需业务确认”，严禁自己编故事。</li></ul>
+<p>要是 AI 某一步把口径理解偏了，<strong>别喊“重做”</strong>——那样会把前面洗干净的数据也推倒重来。局部纠偏只说四件事：错在哪、正确口径是什么、保留哪段、从哪步重跑。比如：“‘下滑客户’指本周低于上周，不是总额倒数；保留已完成的数据去重，从筛选和出周报这步重跑，原件不动。”</p>
+<hr>
+<h2>四、文件生成了不算完，按「五层验收对照表」把关</h2>
+<p>屏幕上弹出“已完成”，别急着转发老板。上线前照表打钩，5 分钟就能查透：</p>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>核心检查项</th><th>怎么查</th><th>常见翻车坑</th></tr></thead><tbody><tr><td><strong>第 1 层：文件存在</strong></td><td>位置对不对、原件动没动</td><td>打开 <code>03-最终交付</code>，核对 <code>01-原始资料</code> 修改时间</td><td>原导出表被意外覆盖</td></tr><tr><td><strong>第 2 层：要求完整</strong></td><td>三份交付物齐不齐</td><td>查周报、带公式核算表、冲突清单是否齐全</td><td>只写了纯文字总结，没按项目整合</td></tr><tr><td><strong>第 3 层：信息正确</strong></td><td>人名、日期、金额准不准</td><td>每区随机抽 2 笔大单，回原始 Excel 逐格核对</td><td>把“有人建议”写成“会议决定”</td></tr><tr><td><strong>第 4 层：来源可溯</strong></td><td>关键数字能不能追到原表</td><td>点开标注的源文件名与行号，核实计算口径</td><td>查不到数字从哪张表算出来的</td></tr><tr><td><strong>第 5 层：直接可用</strong></td><td>能不能直接拿去开会派活</td><td>看待办有无负责人与截止日，冲突项能否拍板</td><td>语句顺溜但全是空话，落地不了</td></tr></tbody></table></div>
+<p>前两层只能证明“文件造出来了”，<strong>后三层才决定这份周报能不能摆上老板的会议桌</strong>。</p>
+<hr>
+<h2>五、先跑稳三周再定时，权限守死两道人工门</h2>
+<p>第一次跑通，千万别急着装十几个插件、连邮箱设全自动群发。<strong>如果一套流程每周还要大改，开定时只会让错误每周准点群发一次。</strong></p>
+<p>稳妥的上线节奏就两步：</p>
+<p>先连续手动跑稳 <strong>3 到 4 周</strong>，把每次发现的口径坑补进规则，等输入输出彻底稳定，再沉淀成固定模板，设成每周五下午 4 点自动汇总到 <code>03-最终交付</code>。</p>
+<p>同时按风险分级给权限：查询、读取、写入、对外发送风险逐级升高。只需读导出表，就绝不开外发权；<strong>数据写回业务系统前、周报发进管理群前，必须各留一道人工确认门</strong>。</p>
+<p>算完这笔账很明白：<strong>老 ERP 改造费 0 元，原始表 0 修改风险，1 天搭好四格隔离工作台</strong>，把周五 4 小时拼表对单压成 15 分钟复核红框冲突项。</p>
+<p>这周挑一份最磨人的周报，建好四个格子、锁死原件跑一遍，比听半年概念课管用得多。</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
