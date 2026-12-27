@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>客户改了两次样，仓库怎么知道该寄哪一件？｜融生道｜FDE现场日记</title>
+  <meta name="description" content="周三下午四点，快递员到了。跟单员在群里问“蓝色那件发了吗？”仓管拍了张照片，颜色没错。把尺子放上去才发现，短了两厘米。 这是个模拟的外贸寄样场景。它最容易让人误判的地方在于，业务和仓库手里各有一条正确消息。 假设样号为S-07。周一邮件写红色、长20厘米。周二客户回“换蓝色，其他照旧”。周三又回“再加长2厘米”。如果只取最后一封，颜色丢了。如果搜“蓝色”取出周二的附件，长度又旧了。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 老ERP与对单工作台">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-27-sample-revision-244f0e.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="客户改了两次样，仓库怎么知道该寄哪一件？">
+  <meta property="og:description" content="周三下午四点，快递员到了。跟单员在群里问“蓝色那件发了吗？”仓管拍了张照片，颜色没错。把尺子放上去才发现，短了两厘米。 这是个模拟的外贸寄样场景。它最容易让人误判的地方在于，业务和仓库手里各有一条正确消息。 假设样号为S-07。周一邮件写红色、长20厘米。周二客户回“换蓝色，其他照旧”。周三又回“再加长2厘米”。如果只取最后一封，颜色丢了。如果搜“蓝色”取出周二的附件，长度又旧了。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "客户改了两次样，仓库怎么知道该寄哪一件？",
+      "description": "周三下午四点，快递员到了。跟单员在群里问“蓝色那件发了吗？”仓管拍了张照片，颜色没错。把尺子放上去才发现，短了两厘米。 这是个模拟的外贸寄样场景。它最容易让人误判的地方在于，业务和仓库手里各有一条正确消息。 假设样号为S-07。周一邮件写红色、长20厘米。周二客户回“换蓝色，其他照旧”。周三又回“再加长2厘米”。如果只取最后一封，颜色丢了。如果搜“蓝色”取出周二的附件，长度又旧了。",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "inLanguage": "zh-CN",
+      "articleSection": "老ERP与对单工作台",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "老ERP与对单工作台"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-27-sample-revision-244f0e.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：老ERP与对单工作台 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-27</span>
+          <span>主题：老ERP与对单工作台</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">老ERP与对单工作台</span>
+        </div>
+        <h1>客户改了两次样，仓库怎么知道该寄哪一件？</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>周三下午四点，快递员到了。跟单员在群里问“蓝色那件发了吗？”仓管拍了张照片，颜色没错。把尺子放上去才发现，短了两厘米。 这是个模拟的外贸寄样场景。它最容易让人误判的地方在于，业务和仓库手里各有一条正确消息。 假设样号为S-07。周一邮件写红色、长20厘米。周二客户回“换蓝色，其他照旧”。周三又回“再加长2厘米”。如果只取最后一封，颜色丢了。如果搜“蓝色”取出周二的附件，长度又旧了。</div>
+        
+      </header>
+      <p>周三下午四点，快递员到了。跟单员在群里问“蓝色那件发了吗？”仓管拍了张照片，颜色没错。把尺子放上去才发现，短了两厘米。</p>
+<p>这是个模拟的外贸寄样场景。它最容易让人误判的地方在于，业务和仓库手里各有一条正确消息。</p>
+<h2>把三封邮件摊到一行里</h2>
+<p>假设样号为S-07。周一邮件写红色、长20厘米。周二客户回“换蓝色，其他照旧”。周三又回“再加长2厘米”。如果只取最后一封，颜色丢了。如果搜“蓝色”取出周二的附件，长度又旧了。</p>
+<p>把表格分成客户要求和实物记录两块。要求栏填蓝色、22厘米，颜色旁边挂周二原文，长度旁边挂周一的基数和周三的增量。实物栏由仓库填蓝色、20厘米，附带样签的尺量照片。两边不能共用一个长度格，否则仓库录完实测值，客户要求也跟着变了。</p>
+<h2>给工作台一个能按下去的暂停键</h2>
+<p>用老系统导出的样号做索引。同一客户如果有多个打样批次，再加批次号。先在副本里演练，不给工具改订单的权限。让AI摘录原话、标明改的是哪个字段、列出修改前后值。哪一封找不到，就让对应格子空着。</p>
+<p>这次颜色相同，长度差2厘米。工作台显示“暂停交寄”，并把两条证据并排给跟单员。仓库不必翻完整个邮件串，业务也不能只回一句“我确认过了”就把红灯关掉。</p>
+<p>还有一种更麻烦的情况。客户只写“再长一点”，没给数字。这时表里应该出现一个待回答的问题：“请确认最终总长以及测量起止点。”等回复后再登记，不能拿上一单的加长量补空格。</p>
+<h2>谁能把箱子交出去</h2>
+<p>跟单员核对最终版本和客户确认邮件，仓库换样后重拍尺子与样签。两人各自留下确认时间。如果确认后又来一封改样邮件，先前的放行记录保留，新版本回到待核对。已经交接给快递的件，单列出来人工联系承运方，表格改色不会让包裹回来。</p>
+<h2>常见问题</h2>
+<h3>不换老ERP能不能先做自动对单？</h3>
+<p>可以先导出样号、批次和规格，只在只读副本上找差异。第一轮保留原来的人工交接，统计工具漏掉了什么。</p>
+<h3>怎么验收外贸跟单工具？</h3>
+<p>拿十张已知结果的旧单做盲测，混入只改颜色、连续改尺寸、单位不明和完全正确的单。分别数错放和误拦，两项分开看。</p>
+<h3>两家供应商的尺寸写法不同怎么办？</h3>
+<p>保留原始单位，再建一列统一换算。先核对量的是外长还是内长。测量口径不同，哪怕换算后的数字一样也要让人复核。</p>
+<p>融生道｜FDE现场日记</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
