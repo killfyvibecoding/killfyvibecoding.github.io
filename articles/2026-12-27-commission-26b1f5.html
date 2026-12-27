@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>提成按签单算还是按回款算？拿一笔十万单拆清两边都在吃什么亏｜融生道｜FDE现场日记</title>
+  <meta name="description" content="年底定明年业绩指标，或者换一份销售工作看录用通知时，很多人第一眼只盯提成比例是 5% 还是 8%。可真正让老板和销售闹掰的，往往不是点数差了几个点，而是结算口径写了“按签单算”还是“按回款算”。全按签单发，公司替劣质账期兜底；全按回款发，销售替内部交付拖延背锅。两种“一刀切”看似各护一边，其实都在把风险悄悄藏进同一张账表里。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 老ERP与对单工作台">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-27-commission-26b1f5.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="提成按签单算还是按回款算？拿一笔十万单拆清两边都在吃什么亏">
+  <meta property="og:description" content="年底定明年业绩指标，或者换一份销售工作看录用通知时，很多人第一眼只盯提成比例是 5% 还是 8%。可真正让老板和销售闹掰的，往往不是点数差了几个点，而是结算口径写了“按签单算”还是“按回款算”。全按签单发，公司替劣质账期兜底；全按回款发，销售替内部交付拖延背锅。两种“一刀切”看似各护一边，其实都在把风险悄悄藏进同一张账表里。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "提成按签单算还是按回款算？拿一笔十万单拆清两边都在吃什么亏",
+      "description": "年底定明年业绩指标，或者换一份销售工作看录用通知时，很多人第一眼只盯提成比例是 5% 还是 8%。可真正让老板和销售闹掰的，往往不是点数差了几个点，而是结算口径写了“按签单算”还是“按回款算”。全按签单发，公司替劣质账期兜底；全按回款发，销售替内部交付拖延背锅。两种“一刀切”看似各护一边，其实都在把风险悄悄藏进同一张账表里。",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "inLanguage": "zh-CN",
+      "articleSection": "老ERP与对单工作台",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "老ERP与对单工作台"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-27-commission-26b1f5.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "做现款现货、几天就结清的小单业务，还需要按节点拆提成吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要强行拆复杂。如果绝大部分订单都在发货前全款到账、账期极短，签单和回款几乎重合，直接按确认收款且过退换期核算即可，重点盯住退货冲减规则，避免为了形式而增加财务核算成本。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "小公司没有专职法务，怕客户拖欠尾款，怎么既防坏账又不伤销售积极性？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "把风控前移到签单前，而不是等出事后全扣提成。比如设定清晰的账期红线和赊销上限：标准首付比例以上按正常流程走，超过上限的大额赊销必须走管理层审批；审批通过后按节点发，未批先放账的才由经办人承担相应比例风险。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "个人或财务能让 AI 帮忙核算分节点提成表吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，但要按“给规则、喂脱敏表、人工复核公式”三步走。只提供合同代号、总额、提成比例、各期实收金额和状态列，让 AI 生成计算公式或核对清单，再抽查几笔手工验算，严禁上传真实客户隐私、身份证号、银行回单原件和完整合同扫描件。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：老ERP与对单工作台 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-27</span>
+          <span>主题：老ERP与对单工作台</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">老ERP与对单工作台</span>
+        </div>
+        <h1>提成按签单算还是按回款算？拿一笔十万单拆清两边都在吃什么亏</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>年底定明年业绩指标，或者换一份销售工作看录用通知时，很多人第一眼只盯提成比例是 5% 还是 8%。可真正让老板和销售闹掰的，往往不是点数差了几个点，而是结算口径写了“按签单算”还是“按回款算”。全按签单发，公司替劣质账期兜底；全按回款发，销售替内部交付拖延背锅。两种“一刀切”看似各护一边，其实都在把风险悄悄藏进同一张账表里。</div>
+        
+      </header>
+      <p>年底定明年业绩指标，或者换一份销售工作看录用通知时，很多人第一眼只盯提成比例是 5% 还是 8%。可真正让老板和销售闹掰的，往往不是点数差了几个点，而是结算口径写了“按签单算”还是“按回款算”。全按签单发，公司替劣质账期兜底；全按回款发，销售替内部交付拖延背锅。两种“一刀切”看似各护一边，其实都在把风险悄悄藏进同一张账表里。</p>
+<h2>把一笔 10 万块的单子摊在桌上算</h2>
+<p>我们先拿一笔假设算例把账算清（以下数字均为假设算例，非实测数据，仅用于演示现金流与权责差异）。假设签下一笔 100,000 元的合同，提成比例 5%，满额提成是 5,000 元。合同约定三期付款：签约先付 30% 首付（30,000 元），交付验收后付 40%（40,000 元），最后 30% 尾款（30,000 元）留 60 天账期。</p>
+<p>如果制度写死“全按签单发”，销售签字当月就拿走 5,000 元。可公司当月只进了 30,000 元现金，还要先垫付采购和交付成本。万一最后 30,000 元尾款成了坏账，公司不仅亏掉货款和成本，还多倒贴出去 1,500 元已经发掉的提成。更现实的副作用是，只认签单不认回款，会倒逼部分人靠放宽账期、签高风险客户来冲业绩，把催收烂摊子留给财务。</p>
+<p>反过来，如果制度写死“全按回款发”，签约当月销售只拿到 1,500 元，剩下 3,500 元全挂在账上。老板以为这样绝对安全，却忽略了另一种现场情况：客户本来信用良好、也准备按期打款，结果卡住验收的是自家工厂排产延期、交付少做了一项功能，或者财务拖了两周才开出发票。钱没进来不是销售的问题，可 3,500 元提成一直冻在账上。时间一长，能签优质大单的销售要么只挑现款小单做，要么直接离职。</p>
+<h2>吵架的根源，是把两种风险混在了一起</h2>
+<p>一笔生意从合同盖章到钱落进银行账户，至少要过两道关。第一道关是“客户有没有支付能力、条款合不合规”，这属于客户信用与谈单质量，主导权在销售手里；第二道关是“东西按期交没交、质量过不过关、开票对账快不快”，这属于内部履约能力，主导权在生产、交付和财务手里。</p>
+<p>只按签单算，相当于让公司替第一道关兜底；只按回款算，相当于让销售替第二道关背锅。把两道关的责任混进同一个开关里，不管倾向哪一边，最后都会变成老板觉得“我在白发钱”，销售觉得“干完活拿不到钱”。</p>
+<h2>能长期跑通的提成制度，先把三条边界写死</h2>
+<p>第一条，按收款节点拆发，别等全部结清才动账。拿上面的 10 万元假设单来说，30,000 元首付到账，当月就按实收比例发 1,500 元；中期 40,000 元进账再发 2,000 元；尾款 30,000 元到账结清最后 1,500 元。如果项目回款周期特别长，也可以把 5,000 元拆成一小部分“合规签单激励”加上大部分“实收回款兑现”，既守住现金流底线，又不让一线干完大单当月颗粒无收。</p>
+<p>第二条，把“客户赖账”和“内部卡单”分开记账。合同到期还没回款，先查卡在哪一环。如果是客户自身违约、资金链出问题，或者销售私下口头许诺了超规账期，按回款规则顺延或扣减；如果是因为内部交付延期、质检返工或开票失误导致验收推迟，就不能算销售逾期，应按内部履约责任划分，避免让一线替后端失误买单。</p>
+<p>第三条，提前写死离职在途尾款与超期移交规则。劳资纠纷里最常见的一句扯皮就是“人走了，还没回款的尾款提成还算不算”。进场前就把附件写明白：离职前已合规签约、在正常账期或约定窗口期（例如 90 天内）顺利回款的订单，按什么比例结给原跟进人；超过窗口期需要新同事接手催收或转法务处理的，按什么比例切分。白纸黑字写在前面，比离职时拍桌子讲人情省心太多。</p>
+<h2>怕分节点算账太麻烦，先理顺台账再借力工具</h2>
+<p>不少中小企业的老板并非不懂分节点更公平，而是怕月底算提成把财务熬垮——几十个客户、分批到账、还有开票和验收状态，全靠人工翻聊天记录和零散表格，算错一笔就会伤团队信任。</p>
+<p>这恰恰是企业内部轻量化对账流程和 AI 辅助工具最实在的落点：把合同编号、付款节点、实收流水和验收状态统一收口进一张结构化台账，按既定规则自动核对每笔实收对应的应付提成，并标出逾期卡点，财务只需要复核异常项，不用每月底逐行手算。需要留意的是，用工具做算账演练时，只输入脱敏后的合同编号、金额和节点，不要把客户实名、银行原件和完整签章合同直接上传到外部公共页面。</p>
+<p>好的提成制度不是用来防人的，而是用来把每一份风险都贴上名字。下次再讨论“按签单还是按回款”，不妨把合同付款表拿出来，先把首付节点、内部延期归责和离职结算期这三条线画清楚，两边心里才都有底。</p>
+<h2>常见问题</h2>
+<h3>问：做现款现货、几天就结清的小单业务，还需要按节点拆提成吗？</h3>
+<p>不需要强行拆复杂。如果绝大部分订单都在发货前全款到账、账期极短，签单和回款几乎重合，直接按确认收款且过退换期核算即可，重点盯住退货冲减规则，避免为了形式而增加财务核算成本。</p>
+<h3>问：小公司没有专职法务，怕客户拖欠尾款，怎么既防坏账又不伤销售积极性？</h3>
+<p>把风控前移到签单前，而不是等出事后全扣提成。比如设定清晰的账期红线和赊销上限：标准首付比例以上按正常流程走，超过上限的大额赊销必须走管理层审批；审批通过后按节点发，未批先放账的才由经办人承担相应比例风险。</p>
+<h3>问：个人或财务能让 AI 帮忙核算分节点提成表吗？</h3>
+<p>可以，但要按“给规则、喂脱敏表、人工复核公式”三步走。只提供合同代号、总额、提成比例、各期实收金额和状态列，让 AI 生成计算公式或核对清单，再抽查几笔手工验算，严禁上传真实客户隐私、身份证号、银行回单原件和完整合同扫描件。</p>
+<p>融生道｜FDE现场日记</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
