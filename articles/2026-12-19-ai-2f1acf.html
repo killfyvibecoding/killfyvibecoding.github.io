@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 AI 写代码时，团队为什么还要先写清需求？｜融生道｜FDE现场日记</title>
+  <meta name="description" content="产品、开发和测试可能对同一个需求有不同理解。开始编码前，先记录使用者是谁、要完成什么、哪些事情不在本次范围内，以及谁负责确认。文档不必很长，但应该能让接手的人复述目标。 例如团队要做一项订单查询功能，可以先写明：输入什么、展示哪些字段、没有结果时如何提示、哪些人可以查看。这个例子是流程示意，不代表已交付的客户项目。涉及真实订单或客户信息时，应先处理权限和数据保护。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-19-ai-2f1acf.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="用 AI 写代码时，团队为什么还要先写清需求？">
+  <meta property="og:description" content="产品、开发和测试可能对同一个需求有不同理解。开始编码前，先记录使用者是谁、要完成什么、哪些事情不在本次范围内，以及谁负责确认。文档不必很长，但应该能让接手的人复述目标。 例如团队要做一项订单查询功能，可以先写明：输入什么、展示哪些字段、没有结果时如何提示、哪些人可以查看。这个例子是流程示意，不代表已交付的客户项目。涉及真实订单或客户信息时，应先处理权限和数据保护。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "用 AI 写代码时，团队为什么还要先写清需求？",
+      "description": "产品、开发和测试可能对同一个需求有不同理解。开始编码前，先记录使用者是谁、要完成什么、哪些事情不在本次范围内，以及谁负责确认。文档不必很长，但应该能让接手的人复述目标。 例如团队要做一项订单查询功能，可以先写明：输入什么、展示哪些字段、没有结果时如何提示、哪些人可以查看。这个例子是流程示意，不代表已交付的客户项目。涉及真实订单或客户信息时，应先处理权限和数据保护。",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-19-ai-2f1acf.html"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-19</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span>
+        </div>
+        <h1>用 AI 写代码时，团队为什么还要先写清需求？</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>产品、开发和测试可能对同一个需求有不同理解。开始编码前，先记录使用者是谁、要完成什么、哪些事情不在本次范围内，以及谁负责确认。文档不必很长，但应该能让接手的人复述目标。 例如团队要做一项订单查询功能，可以先写明：输入什么、展示哪些字段、没有结果时如何提示、哪些人可以查看。这个例子是流程示意，不代表已交付的客户项目。涉及真实订单或客户信息时，应先处理权限和数据保护。</div>
+        
+      </header>
+      <h2>先把要解决的问题写出来</h2>
+<p>产品、开发和测试可能对同一个需求有不同理解。开始编码前，先记录使用者是谁、要完成什么、哪些事情不在本次范围内，以及谁负责确认。文档不必很长，但应该能让接手的人复述目标。</p>
+<h2>把需求变成可以检查的结果</h2>
+<p>例如团队要做一项订单查询功能，可以先写明：输入什么、展示哪些字段、没有结果时如何提示、哪些人可以查看。这个例子是流程示意，不代表已交付的客户项目。涉及真实订单或客户信息时，应先处理权限和数据保护。</p>
+<h2>让改动有出处</h2>
+<p>需求定稿后，记录版本、负责人和待决问题。有人提出新增条件时，先说明影响，再更新文档并通知相关角色。开发可以借助 AI 提出方案或生成代码，但人员仍要检查方案、安全性和测试结果。</p>
+<h2>用一个小需求试行</h2>
+<p>先挑影响范围清楚、可以回退的小功能，记录讨论时间、返工原因和测试结果。试行结束后由团队复盘：哪些文字帮助了协作，哪些只是增加负担。不要把一次演示或生成代码的速度当成整体交付效果。</p>
+<h2>参考工具与边界</h2>
+<p>GitHub 的 Spec Kit 文档介绍了从需求说明、计划、任务到实现与核验的结构化工作方式，可供团队参考；本文的分工建议和订单查询示例是独立撰写的实践建议，并非 GitHub 的客户案例，也不依赖特定工具。工具与流程应按团队实际情况调整。</p>
+<p>资料来源：GitHub Spec Kit 官方文档（2026-12-19 查阅）：https://github.github.com/spec-kit/</p>
+<p>融生道｜FDE现场日记</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>

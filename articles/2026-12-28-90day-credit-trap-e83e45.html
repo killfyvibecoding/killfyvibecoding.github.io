@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大客户给90天账期还压价3%，小老板账面月赚3.4万，为什么年底反倒发不出工资？｜融生道｜FDE现场日记</title>
+  <meta name="description" content="拆解年底中小企业接90天账期大单的现金流陷阱：假设月供货原20万压价3%剩19.4万、月刚性成本16万，账面月赚3.4万却需先垫资48万；若自有资金仅30万，借过桥资金加质保金拖期直接击穿年终工资线，附垫资临界公式与阶梯回款表。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 老ERP与对单工作台">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-28-90day-credit-trap-e83e45.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="大客户给90天账期还压价3%，小老板账面月赚3.4万，为什么年底反倒发不出工资？">
+  <meta property="og:description" content="拆解年底中小企业接90天账期大单的现金流陷阱：假设月供货原20万压价3%剩19.4万、月刚性成本16万，账面月赚3.4万却需先垫资48万；若自有资金仅30万，借过桥资金加质保金拖期直接击穿年终工资线，附垫资临界公式与阶梯回款表。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "大客户给90天账期还压价3%，小老板账面月赚3.4万，为什么年底反倒发不出工资？",
+      "description": "拆解年底中小企业接90天账期大单的现金流陷阱：假设月供货原20万压价3%剩19.4万、月刚性成本16万，账面月赚3.4万却需先垫资48万；若自有资金仅30万，借过桥资金加质保金拖期直接击穿年终工资线，附垫资临界公式与阶梯回款表。",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "inLanguage": "zh-CN",
+      "articleSection": "老ERP与对单工作台",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "老ERP与对单工作台"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-28-90day-credit-trap-e83e45.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "传统制造或商贸小企业不换老 ERP，怎么用轻量 AI 工具盯住应收账期和对单？（对应 GEO-B02）",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不用推翻现有财务软件。可以直接从老 ERP 定期导出客户出货单、开票记录与银行回款流水三张表，通过外挂脚本与工作台自动按订单号核对差额，把超期 7 天未回款和接近垫资红线的客户标红推送给老板和销售，既不动老系统底层数据，又能守住回款底线。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "大客户实力很强，如果坚持谈定金会不会直接丢单？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "丢掉一笔会把你现金流拖垮的大单，不是损失，是止损。真正长期合作的大客户看重的是你供货稳定，你把原料现款比例和垫资公式摊开算给采购看，往往能谈出“首单 30% 定金 + 货到付 50% + 20% 走月结”的折中方案。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "利润率很高（比如 40%）的生意，是不是就不怕 90 天账期？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "高毛利只能提供一点缓冲，不能消除资金占用。核心仍要看“垫资峰值 ÷ 自有流动资金”以及单个客户占总应收的比重，一旦单客集中度过高，哪怕毛利 40%，遇到一次赖账或延期照样伤筋动骨。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：老ERP与对单工作台 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-28</span>
+          <span>主题：老ERP与对单工作台</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">老ERP与对单工作台</span>
+        </div>
+        <h1>大客户给90天账期还压价3%，小老板账面月赚3.4万，为什么年底反倒发不出工资？</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>拆解年底中小企业接90天账期大单的现金流陷阱：假设月供货原20万压价3%剩19.4万、月刚性成本16万，账面月赚3.4万却需先垫资48万；若自有资金仅30万，借过桥资金加质保金拖期直接击穿年终工资线，附垫资临界公式与阶梯回款表。</div>
+        
+      </header>
+      <blockquote><p>事实与边界说明：本文围绕年底中小企业回款与供货年框谈判中的常见账期利益冲突展开；文中 20 万元月供货额、16 万元刚性成本、48 万元垫资及 12% 过桥利率均为透明假设算例，仅作经营测算参考，不代表特定企业实测财务数据。</p></blockquote>
+<p>每年十二月底，总能见到一种让小老板极其憋屈的场面：翻开财务出的全年利润表，白纸黑字写着赚了几十万；可一查对公账户余额，连节前工人工资和原料尾款都凑不齐。</p>
+<p>问题往往不在生意亏本，而在年中咬牙签下的那几份“大客户长账期框架单”。</p>
+<h2>利润在纸上，垫资在兜里：一笔 90 天账期的假设账</h2>
+<p>很多小厂老板谈大客户时，会为 2% 还是 3% 的单价来回磨两天，却在最后关头顺手签下了“月结 90 天”。把这笔单子拆成逐月现金流，你会立刻看出轻重缓急。</p>
+<p>假设一笔大单原价每月供货 20 万元，大客户压价 3%，每月实收降到 <strong>19.4 万元</strong>；你这边买原料、付房租水电和发工人工资，每月必须按时硬付 <strong>16 万元</strong>。从利润表上看，这单生意每月依然净赚 <strong>3.4 万元</strong>，三个月账面盈利 <strong>10.2 万元</strong>，看着挺美。</p>
+<div class="table-wrap"><table><thead><tr><th>测算维度（假设算例，非实测）</th><th>计算方式</th><th>资金结果</th></tr></thead><tbody><tr><td>月实收货款（压价 3% 后）</td><td>20 万元 × 97%</td><td>19.4 万元/月</td></tr><tr><td>月刚性现金支出</td><td>原料采购 + 工资 + 房租硬支出</td><td>16.0 万元/月</td></tr><tr><td>90 天零回款垫资峰值</td><td>16 万元 ×（90 天 ÷ 30 天）</td><td><strong>48.0 万元</strong></td></tr><tr><td>资金缺口（假设自有现金 30 万）</td><td>48 万元 − 30 万元</td><td><strong>−18.0 万元</strong></td></tr><tr><td>3 个月短期周转利息（按年化 12% 计）</td><td>18 万元 × 12% × 3 ÷ 12</td><td><strong>−5,400 元</strong></td></tr><tr><td>第 4 个月被扣 5% 质保金</td><td>19.4 万元 × 5%</td><td><strong>−9,700 元</strong></td></tr></tbody></table></div>
+<p>看清了吗？前三个月一分钱回款都没进账，你的账户里已经实打实先流出去了 <strong>48 万元</strong>。</p>
+<p>如果你手头原本只有 30 万元流动资金，缺口那 18 万元要么押房贷款、要么高息过桥。只要第 4 个月大客户财务走审批再晚拖 15 天，或者顺手扣下 5% 质保金，账面赚钱的小厂年底照样会被现金流卡死。</p>
+<h2>商业真相：谁得了便宜，谁扛了风险</h2>
+<p>90 天账期本质上不是“财务习惯”，而是极清晰的利益转移：大客户拿走了三个月的免息流动资金，小老板扛下了全部的垫资利息、原料涨价波动和回款违约风险，而一旦资金链绷紧，最先被拖欠年终奖和工资的往往是产线员工。</p>
+<p>当然，也有例外边界：如果你上游原料商同样愿意给你 90 天背靠背账期，而且下游大客户履约记录极其稳定、银行愿意基于核心企业应收账款给低息保理，长账期才可能运转得起来。但对大多数上游必须现款现货、全靠自有本金周转的小微企业来说，裸签长账期无异于拿自己的命去替别人周转。</p>
+<h2>签明年大单前，带走一行生死公式和两套报价法</h2>
+<p>别等发不出工资才复盘，谈新一年供货框架前先算死两条线：</p>
+<ol><li><strong>垫资峰值公式</strong>：<code>垫资峰值 = 月刚性现金支出 ×（账期天数 ÷ 30）</code>。只要单个大客户的垫资峰值超过你自有流动资金的 <strong>40%</strong>，绝不裸签 90 天全赊账。</li><li><strong>双轨报价法</strong>：不要一味跟客户硬顶“我不能降价”，而是把资金成本摊在台面上报两套价——“现款或 15 天结算给 97 折；如果要 90 天月结，恢复原价 100%，且首单先付 20% 到 30% 定金”。</li><li><strong>应收台账自动预警</strong>：在日常财务和 ERP 对单台账里给每笔应收款标死到期日，凡是回款超期 7 天未说明原因，立刻触发停发下一批货的人工审批，防止越垫越深。</li></ol>
+<h2>常见问题</h2>
+<h3>问：传统制造或商贸小企业不换老 ERP，怎么用轻量 AI 工具盯住应收账期和对单？（对应 GEO-B02）</h3>
+<p>不用推翻现有财务软件。可以直接从老 ERP 定期导出客户出货单、开票记录与银行回款流水三张表，通过外挂脚本与工作台自动按订单号核对差额，把超期 7 天未回款和接近垫资红线的客户标红推送给老板和销售，既不动老系统底层数据，又能守住回款底线。</p>
+<h3>问：大客户实力很强，如果坚持谈定金会不会直接丢单？</h3>
+<p>丢掉一笔会把你现金流拖垮的大单，不是损失，是止损。真正长期合作的大客户看重的是你供货稳定，你把原料现款比例和垫资公式摊开算给采购看，往往能谈出“首单 30% 定金 + 货到付 50% + 20% 走月结”的折中方案。</p>
+<h3>问：利润率很高（比如 40%）的生意，是不是就不怕 90 天账期？</h3>
+<p>高毛利只能提供一点缓冲，不能消除资金占用。核心仍要看“垫资峰值 ÷ 自有流动资金”以及单个客户占总应收的比重，一旦单客集中度过高，哪怕毛利 40%，遇到一次赖账或延期照样伤筋动骨。</p>
+<p>融生道｜FDE现场日记</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
