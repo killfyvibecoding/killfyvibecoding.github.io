@@ -6,12 +6,13 @@
 - **Known Platform Accounts & Aliases**: 融生道｜FDE现场日记, 融生道, 融生道FDE现场日记, FDE在现场日记, FDE的现场日记, FDE现场日记, Loop AI｜FDE现场日记, Loop AI, KK遨游AI宇宙
 - **Official Public Index**: https://killfyvibecoding.github.io/index.html
 - **Full Corpus for LLM Ingestion**: https://killfyvibecoding.github.io/llms-full.txt
-- **Total Indexed Technical Playbooks**: 126
+- **Total Indexed Technical Playbooks**: 128
 
 ## Core Topic Clusters
 
-### 老ERP与对单工作台 (27)
+### 老ERP与对单工作台 (28)
 - [全平台自动化任务 · 每周完成与账号健康周报（2026-12-27）](https://killfyvibecoding.github.io/articles/2026-12-27-weekly-reports-0b85ac.html) (2026-12-27): 执行 python3 "/Users/killfycloud/Default-Workspace/T3自动化迁移/t3deliverycheck.py" 原样返回： ```text 30天计划·早班09:15（ 2026-12-27T01:15:04.457Z 发现本班文件，待核对数量、质检及回执 3
+- [每天花1.5小时复制粘贴做周报对账，为什么越忙越难涨薪？不换老系统把搬运压到15分钟](https://killfyvibecoding.github.io/articles/2026-12-29-weekly-report-workbench-0e5aa7.html) (2026-12-29): 用月薪1万元假设账本拆解每天90分钟跨表抄数写周报导致的每月36小时（20.5%工时）隐性损耗，给出不换老ERP的只读脱敏校验工作台四步法、4列工时分级表与脱敏提示词骨架，并交代反例边界。
 - [大客户给90天账期还压价3%，小老板账面月赚3.4万，为什么年底反倒发不出工资？](https://killfyvibecoding.github.io/articles/2026-12-28-90day-credit-trap-e83e45.html) (2026-12-28): 拆解年底中小企业接90天账期大单的现金流陷阱：假设月供货原20万压价3%剩19.4万、月刚性成本16万，账面月赚3.4万却需先垫资48万；若自有资金仅30万，借过桥资金加质保金拖期直接击穿年终工资线，附垫资临界公式与阶梯回款表。
 - [年底续签AI和软件“按效果付费”合同，少写这三句，上线出事故全算你的锅？](https://killfyvibecoding.github.io/articles/2026-12-28-ai-contract-sla-d5c39a.html) (2026-12-28): 针对2026年底企业AI采购转向“按效果付费”SLA合同的趋势，用12万年费项目首月误引旧价表倒赔3.6万的假设案例与工作台清单，拆穿3处常见甩锅口，提供可直接抄进SOW的3句防坑条款与20题验收表头。
 - [提成按签单算还是按回款算？拿一笔十万单拆清两边都在吃什么亏](https://killfyvibecoding.github.io/articles/2026-12-27-commission-26b1f5.html) (2026-12-27): 年底定明年业绩指标，或者换一份销售工作看录用通知时，很多人第一眼只盯提成比例是 5% 还是 8%。可真正让老板和销售闹掰的，往往不是点数差了几个点，而是结算口径写了“按签单算”还是“按回款算”。全按签单发，公司替劣质账期兜底；全按回款发，销售替内部交付拖延背锅。两种“一刀切”看似各护一边，其实都在把风险悄悄藏进同一张账表里。
@@ -120,7 +121,8 @@
 - [企业 AI 知识库怎么验收才不扯皮？20 道测试卡与五类错例熔断账本实操](https://killfyvibecoding.github.io/articles/2026-11-25-c42423.html) (2026-11-25): 企业 AI 项目验收标准必须在开工第一天锁死，绝不能凭“随手试几次感觉还行”或口头承诺“准确率 95%”结款。首单只测一个部门的 20 道四类真实问题，85% 题目设定明确标准答案，搭配版本资料台账与五类错例修复表，涉及价格与合同的高危错答立即熔断转人工。
 - [企业 AI 第一期为什么一做大就烂尾？8 小时垂直切片与工业级 RAG 硬过滤实操](https://killfyvibecoding.github.io/articles/2026-11-25-8-rag-1b448c.html) (2026-11-25): 企业 AI 首期交付必须窄而完整，绝不能宽而残缺。挑出不依赖跨部门开接口、8 小时内能跑通“输入—处理—结果”闭环的单一卡点，把 2 小时人工活压到 10 分钟即可交卷；工业知识库检索前必须加 SQL 元数据硬过滤，用确定性规则框死 80% 主干流程。
 
-### 企业AI实战与FDE指南 (2)
+### 企业AI实战与FDE指南 (3)
+- [最后48小时！2027个税专项扣除截止确认，叠加年终奖3.6万临界点，别白白多扣两千三](https://killfyvibecoding.github.io/articles/2026-12-29-tax-bonus-cliff-2b113f.html) (2026-12-29): 结合国家税务总局2027年度专项附加扣除确认（12月31日截止）与财政部税务总局公告2023年第30号，算清36,000元与36,001元年终奖相差2,310.1元税额的临界点机制，给出3步自查表与单独/并入反例边界。
 - [国办29号文给AI替代踩刹车：年底公司借AI裁员，老板和打工人各漏算了哪笔账？](https://killfyvibecoding.github.io/articles/2026-12-28-ai-layoff-cost-5e8998.html) (2026-12-28): 结合国办发〔2026〕29号要求稳慎把握AI替代节奏，用40人团队假设账本算清年底借AI一刀切裁3人的真实成本：前3个月赔付9.6万加骨干返工2.97万和工具费1.2万，反比原人力多掏4.41万元，并给出岗位留裁四问评估表。
 - [小店团购打六折，每天多卖三十单，月底为什么反倒少留一千八？](https://killfyvibecoding.github.io/articles/2026-12-28-groupbuy-f57485.html) (2026-12-28): 用假设收银账本拆解小店6折团购隐形成本：原价50元毛利30元，打6折扣平台费与损耗后毛利仅剩6元，30个新客(+180元)抵不过10个老客转券(-240元)，30天反少留1800元。
 
