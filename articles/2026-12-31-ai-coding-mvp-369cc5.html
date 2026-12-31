@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>非程序员用AI Coding做副业小工具，为什么9成烂在“一改按钮就崩盘”？这套4步可控工作台先跑通上线｜融生道｜FDE现场日记</title>
+  <meta name="description" content="基于《AI Coding新手学习路线》工程原则与FDE交付视角，拆解非技术人群用AI做副业小工具频发联动崩盘、登录认证与权限授权混淆及无法回滚的根因，给出边界文档、Git存档单步修改、4行防翻车指令与6项上线安全自查表。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-31-ai-coding-mvp-369cc5.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="非程序员用AI Coding做副业小工具，为什么9成烂在“一改按钮就崩盘”？这套4步可控工作台先跑通上线">
+  <meta property="og:description" content="基于《AI Coding新手学习路线》工程原则与FDE交付视角，拆解非技术人群用AI做副业小工具频发联动崩盘、登录认证与权限授权混淆及无法回滚的根因，给出边界文档、Git存档单步修改、4行防翻车指令与6项上线安全自查表。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "非程序员用AI Coding做副业小工具，为什么9成烂在“一改按钮就崩盘”？这套4步可控工作台先跑通上线",
+      "description": "基于《AI Coding新手学习路线》工程原则与FDE交付视角，拆解非技术人群用AI做副业小工具频发联动崩盘、登录认证与权限授权混淆及无法回滚的根因，给出边界文档、Git存档单步修改、4行防翻车指令与6项上线安全自查表。",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-31-ai-coding-mvp-369cc5.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "完全零编程基础，第一周用AI Coding做什么项目不容易半途而废？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先别做商城、社区或复杂管理系统。头一周选不需要登录和数据库的单页小工具，比如报价计算器、单位换算器或简单的表单校验页，先练熟“让AI解释目录结构，做一次小改动，看改动差异并在浏览器实测”这套动作。跑通后再按“有状态本地工具 → 带登录和数据库的小产品”阶梯升级。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么判断AI做出来的带登录小工具能不能安心开放给客户试用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先做三项实测：注册账号A和账号B，用A登录后台后手动把网址或接口参数里的记录编号换成B的，看能不能读到或删掉B的数据；在项目代码里全局搜索密钥和密码关键字，确认没有硬编码在前端页面里；删掉一条测试数据后刷新数据库，确认确实删除且普通用户无法访问管理接口。任何一项没过，都先别对外开放。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "小微企业自己用AI做内部工具，和找专业FDE团队交付的边界在哪？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "单人用的计算器、静态展示页或者轻度数据整理脚本，老板或业务骨干按可控工作台完全可以自己用AI做出来试跑。一旦涉及老ERP或财务数据互通，或者需要多人分级审批权限和客户隐私合规留痕，单靠个人零散提示词维护成本极高，更稳妥的做法是自己跑通原型验证需求后，再交由懂业务边界的FDE团队用明确的验收清单（SOW）做工程加固与交付。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-31</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span>
+        </div>
+        <h1>非程序员用AI Coding做副业小工具，为什么9成烂在“一改按钮就崩盘”？这套4步可控工作台先跑通上线</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>基于《AI Coding新手学习路线》工程原则与FDE交付视角，拆解非技术人群用AI做副业小工具频发联动崩盘、登录认证与权限授权混淆及无法回滚的根因，给出边界文档、Git存档单步修改、4行防翻车指令与6项上线安全自查表。</div>
+        
+      </header>
+      <p>这两年很多人花几百块订阅AI编程工具，想着不会写代码也能靠一句话搓出收费小工具或接小微外包。首日往往很兴奋：几分钟就有了一个能点的网页，说一句“加个登录”或“换成深色背景”，界面也真跟着变了。</p>
+<p>可过了三天，画风就急转直下。改一个按钮样式，旁边的提交表单坏了；登录看起来能跑，结果用户A改一下网址里的编号就能看见用户B的数据；对话框里AI信誓旦旦回复“已修复”，刷新浏览器照样一片红字报错；好不容易部署到线上，出了故障连退回上一版都不知道从哪点。</p>
+<p>工具本身没坏。真正把绝大多数新手卡死在半成品阶段的，是一个被严重低估的隐形成本：只会让AI不断生成新代码，却没有一套用来限制修改范围、核验结果和回退故障的控制流程。</p>
+<h2>算一笔非技术创业者的试错时间账（假设算例）</h2>
+<p>把时间换算成现金，差距一眼就能看清。假设一位小微创业者每月花300元订阅AI编程工具，想自己做出一个带表单收集和基础登录的最小可用产品（MVP），替代外面动辄1.5万元的定制外包报价。</p>
+<ul><li>盲写路径：一上来就让AI“做一个完整的客户管理系统”，一次丢进去五六个功能需求，也不做版本存档。假设折腾两周、投入约40小时，代码越改越乱，修好一个 bug 冒出两个新 bug，最后卡在登录权限和部署环节烂尾，40小时全部沉没。</li><li>可控工作台路径：把范围砍到只做1个核心动作且不超过3个页面，先建规则说明文档，每次只改1个小功能并存一次版本快照。按同样假设，7天投入约14小时跑出能发给首批用户试用的上线版本，无效返工时间减少约65%（此数字为假设算例，实际耗时取决于需求复杂度与调试熟手度）。</li></ul>
+<p>省下来的不只是时间，更是避免把“能演示的假页面”误当成“敢收钱的真产品”。</p>
+<h2>动工前先认清最关键的两组概念</h2>
+<p>非程序员不用先啃完厚厚的计算机教材，但有两组直接决定项目会不会翻车的分界线，动工前必须分清：</p>
+<p>先看三类错误。语法错误（比如少了个括号）和运行错误（请求接口失败），现在的AI通常修得很快；真正危险的是产品错误——程序全程没报错，但结果不对，比如价格算错了或者数据串号了。这类错误AI替你拍不了板，必须靠你自己按真实步骤点一遍确认。</p>
+<p>再看认证和授权。认证只管“你是谁”，能输密码登进去就算认证通过；授权才管“你能看什么和改什么”。很多AI快速生成的小工具只做了登录框，没做服务端权限校验，导致普通用户改一下请求参数就能翻看别人提交的订单，这种产品绝不能直接上线给客户用。</p>
+<h2>4步可控工作台：把AI关进工程护栏里</h2>
+<p>参照企业AI现场交付（FDE）里小步验证的思路，新手用AI Coding从0做到可上线，按这四步卡死流程，推进会稳得多。</p>
+<p>先写边界文档再写代码。动工前别急着让AI吐代码，先在项目根目录写一份简短的 <code>PRODUCT.md</code>，写清五件事：给谁用，解决什么核心动作，首版必做哪些功能，明确不做什么，以及怎样算验收通过。头一周先练单页计算器或表单，把MVP死死控制在1个核心动作且最多3个主页面以内。</p>
+<p>改代码前先做Git存档，一次只动一小处。把Git当成游戏存档，每次让AI改功能前先存一个可运行的节点。给AI下指令时，要求它先列出准备修改的文件，禁止顺手重构无关模块。只要改坏了，十秒钟就能回滚到上一个能跑的版本，彻底告别越修越崩。</p>
+<p>把“AI说修好了”当成待验证假设，强制开浏览器实测。每次改动后，自己打开浏览器走一遍完整路径：测正常输入，测空白提交，故意输错格式，切手机屏幕宽度看排版，顺手点开浏览器控制台确认有没有红色报错。碰到故障，把完整报错、复现步骤连同预期与实际结果一起发给AI定位，先看原因再最小范围修复。</p>
+<p>上线前过一遍6项安全与恢复清单。真正准备发给外部用户甚至收费前，逐项核对：所有API密钥和数据库密码只放服务端环境变量，绝不写进前端公开代码；用两个测试账号互改URL参数测越权访问；文件上传限制类型和大小；核对数据库备份位置；确认出错去哪里看日志；提前演练一次部署失败如何回滚。</p>
+<h2>直接复制给AI的4行防翻车指令</h2>
+<p>下次准备让AI帮你加功能或改bug前，直接把下面这4行粘在需求前面，能挡掉八成连锁崩盘：</p>
+<ul><li>这次只实现“【单个小功能】”，不要顺手重构其他页面或公共样式。</li><li>动手改代码前，先列出你打算修改的文件路径和改动原因，等我确认。</li><li>改完后逐条告诉我：实际改了什么，我在浏览器按哪几步验证，还有哪些边界没测。</li><li>涉及登录权限或数据库读写和环境变量时，默认按最小权限处理，拿不准的标出“需人工验证”。</li></ul>
+<h2>常见问题</h2>
+<h3>问：完全零编程基础，第一周用AI Coding做什么项目不容易半途而废？</h3>
+<p>先别做商城、社区或复杂管理系统。头一周选不需要登录和数据库的单页小工具，比如报价计算器、单位换算器或简单的表单校验页，先练熟“让AI解释目录结构，做一次小改动，看改动差异并在浏览器实测”这套动作。跑通后再按“有状态本地工具 → 带登录和数据库的小产品”阶梯升级。</p>
+<h3>问：怎么判断AI做出来的带登录小工具能不能安心开放给客户试用？</h3>
+<p>先做三项实测：注册账号A和账号B，用A登录后台后手动把网址或接口参数里的记录编号换成B的，看能不能读到或删掉B的数据；在项目代码里全局搜索密钥和密码关键字，确认没有硬编码在前端页面里；删掉一条测试数据后刷新数据库，确认确实删除且普通用户无法访问管理接口。任何一项没过，都先别对外开放。</p>
+<h3>问：小微企业自己用AI做内部工具，和找专业FDE团队交付的边界在哪？</h3>
+<p>单人用的计算器、静态展示页或者轻度数据整理脚本，老板或业务骨干按可控工作台完全可以自己用AI做出来试跑。一旦涉及老ERP或财务数据互通，或者需要多人分级审批权限和客户隐私合规留痕，单靠个人零散提示词维护成本极高，更稳妥的做法是自己跑通原型验证需求后，再交由懂业务边界的FDE团队用明确的验收清单（SOW）做工程加固与交付。</p>
+<p>融生道｜FDE现场日记</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
