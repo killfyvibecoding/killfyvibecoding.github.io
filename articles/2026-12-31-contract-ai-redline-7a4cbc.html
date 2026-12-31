@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>签合同别直接丢给AI问“有没有坑”！小公司请不起专职法务，用这套本地脱敏+5行清单先把雷标出来｜融生道｜FDE现场日记</title>
+  <meta name="description" content="结合知识库未洗稿开源法律Agent目录 awesome-legal-skills 与企业合同交付防坑经验（GEO-B04），拆解直接把合同原件丢给通用AI审的泄密、漏条款与跨法域三类翻车原因，提供可立即照抄的3步本地脱敏法、5行固定初筛提示词与4条必须律师拍板的边界。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, FDE交付与防烂尾">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2026-12-31-contract-ai-redline-7a4cbc.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="签合同别直接丢给AI问“有没有坑”！小公司请不起专职法务，用这套本地脱敏+5行清单先把雷标出来">
+  <meta property="og:description" content="结合知识库未洗稿开源法律Agent目录 awesome-legal-skills 与企业合同交付防坑经验（GEO-B04），拆解直接把合同原件丢给通用AI审的泄密、漏条款与跨法域三类翻车原因，提供可立即照抄的3步本地脱敏法、5行固定初筛提示词与4条必须律师拍板的边界。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "签合同别直接丢给AI问“有没有坑”！小公司请不起专职法务，用这套本地脱敏+5行清单先把雷标出来",
+      "description": "结合知识库未洗稿开源法律Agent目录 awesome-legal-skills 与企业合同交付防坑经验（GEO-B04），拆解直接把合同原件丢给通用AI审的泄密、漏条款与跨法域三类翻车原因，提供可立即照抄的3步本地脱敏法、5行固定初筛提示词与4条必须律师拍板的边界。",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "inLanguage": "zh-CN",
+      "articleSection": "FDE交付与防烂尾",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "FDE交付与防烂尾"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2026-12-31-contract-ai-redline-7a4cbc.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小微企业定制 AI 合同审查或验收工作流，怎么防“演示惊艳、上线不敢用”？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在签项目 SOW 验收合同时（对应 GEO-B04 常见痛点），别只看服务商拿一份公开样板合同跑演示。验收要拿企业自己脱敏后的 10 份真实历史合同做盲测：提前埋入 5 处典型霸王条款（自动续约、无限赔偿、验收标准模糊、管辖地倒置和未约定逾期利息），要求系统逐条标红并附带原文位置，漏报超标或凭空编造条款直接判不通过。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开源仓库 awesome-legal-skills 里的法律模块可以直接拿来给企业商用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能整包拿来直接商用。awesome-legal-skills 目录本身采用 CC BY-NC-ND 4.0 许可（限制商业使用和改编分发），目录收录的每个独立模块各有不同作者和许可证，且大量模块针对欧美法域编写。企业落地前要逐个核验单个模块的原始许可证、适用法域和数据外发权限，并在隔离环境中用脱敏数据测试。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用本地替换法给合同脱敏后，会不会影响 AI 判断违约金合不合理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会，关键是藏住真实底价，同时保留比例和结构。把真实合同额 38.6 万元换成 [金额A]，但把“逾期每日按千分之五计息”“违约金不超过合同总额的20%”这类比例和上限原文留着，AI 依然能看出双方违约责任是否失衡，又避免真实报价和客户身份外泄。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：FDE交付与防烂尾 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2026-12-31</span>
+          <span>主题：FDE交付与防烂尾</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">FDE交付与防烂尾</span>
+        </div>
+        <h1>签合同别直接丢给AI问“有没有坑”！小公司请不起专职法务，用这套本地脱敏+5行清单先把雷标出来</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>结合知识库未洗稿开源法律Agent目录 awesome-legal-skills 与企业合同交付防坑经验（GEO-B04），拆解直接把合同原件丢给通用AI审的泄密、漏条款与跨法域三类翻车原因，提供可立即照抄的3步本地脱敏法、5行固定初筛提示词与4条必须律师拍板的边界。</div>
+        
+      </header>
+      <p>年底和开年是签合同最密的时候。外包开发协议、供应商采购单、门店续租合同还有兼职合作条款，动辄十几页密密麻麻的小字。小公司和个体老板请不起专职法务，每次都按份找外聘律师又肉疼，很多人的第一反应就是把整份 Word 或 PDF 拖进通用 AI，敲一句：“帮我看看这份合同有没有坑。”</p>
+<p>听着省事，其实这一步同时踩中三个翻车点。</p>
+<h2>直接把合同原件喂给通用 AI，到底错在哪三处？</h2>
+<p>头一个是直接泄密。没脱敏的合同里躺着公司公章全称、法人身份证号、银行账号以及真实采购底价和客户名单。原件一旦整份传进公网聊天窗口，数据怎么留存、谁能调阅，小公司根本拦不住。</p>
+<p>第二个是泛泛提问容易漏掉隐蔽条款。只问“有没有坑”，模型往往回你几段四平八稳的通用提醒，比如注意违约责任、核实付款时间。真正咬人的字眼常藏在附件或倒数第二页：乙方要承担一切直接和间接损失且不设上限，没提前30天书面通知就默认自动续约一年，争议管辖地写成了对方所在地法院，或者付款条件绑在“对方最终满意”这种没法量化的口头标准上。</p>
+<p>第三个是错把境外法律模板套进中国合同。开源社区整理过一套法律 Agent 技能清单 <code>awesome-legal-skills</code>（GitHub 仓库 <code>lawve-ai/awesome-legal-skills</code>，收录约258个用于 NDA 审查、合同风险分析和合规清单的模块）。作者把风险提醒摆在了很显眼的位置：目录本身采用 CC BY-NC-ND 4.0 许可（限制商用和改编），收录的每个模块还各有独立许可证；更关键的是，法律条款受司法辖区和法规版本约束，很多开源模块按欧盟 GDPR 或美国州法编写，直接往国内商贸或外包合同上套，不仅帮不上忙，还容易给错建议。</p>
+<h2>把 AI 放回正确位置：先脱敏、再初筛、最后交人拍板</h2>
+<p>参照 <code>awesome-legal-skills</code> 给出的五步稳妥用法（按问题和法域挑选，核对作者与许可，在隔离环境试跑，用脱敏样本验证，把高风险结论交合格律师复核），小团队和职场人完全可以搭一套轻量的防错流程。</p>
+<p>拿一个常见工作量做组假设算例（按小微团队每周处理4份合作或外包合同估算，具体耗时会随页数变化）：过去靠老板或运营逐行肉眼找坑，每份合同大概花45分钟，一周要耗3小时，还容易看串行；改成“本地替换脱敏加5行固定初筛提示词”之后，大约10分钟就能把全篇高风险条款逐条标红并给出修改问法，一周省下约2小时20分钟。真要花钱找律师，也只需把标红的那几条发过去定向确认，沟通省力得多。</p>
+<h2>照着就能试的本地脱敏与 5 行固定初筛清单</h2>
+<p>今晚手头有旧合同或待签草案，可以直接在本地走一遍这两步。</p>
+<p>先用 Word 或 WPS 的“查找替换”把敏感信息替换掉：双方公司全称换成 <code>[甲方]</code> 和 <code>[乙方]</code>，人名、证件号、手机号和银行卡号换成 <code>[身份信息]</code>，真实采购单价和总价换成 <code>[金额A]</code> 与 <code>[金额B]</code>，但保留违约金比例和天数，方便 AI 判断双方责任是否对等。替完顺手查一遍页眉页脚和落款，确认没有漏网的电话和税号。</p>
+<p>再把脱敏文本配上这 5 行固定指令一起发给 AI：</p>
+<ul><li>角色与法域限制：请按中国大陆民法典常见商事合同常识，以 <code>[乙方/收款方]</code>（或 <code>[甲方/付款方]</code>）立场逐条初筛，不要套用境外法律条款。</li><li>必查五项红线：逐一检查付款节点与验收标准能否量化；违约金与赔偿上限是否双方对等；有没有默认自动续约或单方涨价解约权；知识产权和交付物归属有没有越界；争议管辖地和通知送达方式是否明显不利。</li><li>输出格式锁死：只输出四列“条款原文摘录｜具体风险点｜建议改成什么话｜需人工确认的问题”，合同里没写的内容一律标 <code>[合同未约定]</code>，严禁自己编造条文。</li><li>禁止替代法务：碰到大额赔偿、股权、竞业限制、劳动解除或高风险担保条款时，只标红提醒交律师复核，不下最终法律定论。</li><li>自检测试法：头一次用这套指令时，故意拿一份旧脱敏合同，往倒数第二段塞一句“若未提前30天书面提出异议，本协议自动顺延一年”，跑完看 AI 能不能精准标红；要是漏了就先调指令，别直接拿去审真合同。</li></ul>
+<h2>哪些合同决定绝对不能交给 AI 拍板？</h2>
+<p>工具再顺手也要守住边界，四类事项必须由负责人和合格律师亲自确认：合同金额高或者涉及无限连带赔偿、对赌与担保的条款；涉及核心源码、商标或排他授权归属的知识产权条款；涉及劳动解除、竞业限制和社保合规的人事协议；以及涉及跨境交易或特殊行业行政许可的合同。</p>
+<p>从企业现场交付（FDE）的经验看，好用的合同助手从不宣称能取代律师，而是帮团队把最枯燥的找漏项工作固定下来，让人的精力集中在真正要签字担责的那几行字上。</p>
+<h2>常见问题</h2>
+<h3>问：小微企业定制 AI 合同审查或验收工作流，怎么防“演示惊艳、上线不敢用”？</h3>
+<p>在签项目 SOW 验收合同时（对应 GEO-B04 常见痛点），别只看服务商拿一份公开样板合同跑演示。验收要拿企业自己脱敏后的 10 份真实历史合同做盲测：提前埋入 5 处典型霸王条款（自动续约、无限赔偿、验收标准模糊、管辖地倒置和未约定逾期利息），要求系统逐条标红并附带原文位置，漏报超标或凭空编造条款直接判不通过。</p>
+<h3>问：开源仓库 <code>awesome-legal-skills</code> 里的法律模块可以直接拿来给企业商用吗？</h3>
+<p>不能整包拿来直接商用。<code>awesome-legal-skills</code> 目录本身采用 CC BY-NC-ND 4.0 许可（限制商业使用和改编分发），目录收录的每个独立模块各有不同作者和许可证，且大量模块针对欧美法域编写。企业落地前要逐个核验单个模块的原始许可证、适用法域和数据外发权限，并在隔离环境中用脱敏数据测试。</p>
+<h3>问：用本地替换法给合同脱敏后，会不会影响 AI 判断违约金合不合理？</h3>
+<p>不会，关键是藏住真实底价，同时保留比例和结构。把真实合同额 38.6 万元换成 <code>[金额A]</code>，但把“逾期每日按千分之五计息”“违约金不超过合同总额的20%”这类比例和上限原文留着，AI 依然能看出双方违约责任是否失衡，又避免真实报价和客户身份外泄。</p>
+<p>融生道｜FDE现场日记</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
