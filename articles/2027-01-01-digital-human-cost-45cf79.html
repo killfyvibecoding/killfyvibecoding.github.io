@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>号称“0成本”的本地数字人口播，真比云端10元一分钟省钱？算清折腾账和6项试播验收｜融生道｜FDE现场日记</title>
+  <meta name="description" content="拆解知识库开源方案 agent-video-pipeline + Duix.Avatar 的真实门槛：Nvidia显卡要求、免费商用边界、作者自述首次跑通2小时+ vs 云端参考价10元/分钟，并给出可直接抄走的60-90秒试播6步验收清单。">
+  <meta name="keywords" content="融生道, FDE现场日记, 企业AI落地, 私有知识库与防幻觉">
+  <meta name="author" content="融生道｜FDE现场日记">
+  <link rel="canonical" href="https://killfyvibecoding.github.io/articles/2027-01-01-digital-human-cost-45cf79.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="号称“0成本”的本地数字人口播，真比云端10元一分钟省钱？算清折腾账和6项试播验收">
+  <meta property="og:description" content="拆解知识库开源方案 agent-video-pipeline + Duix.Avatar 的真实门槛：Nvidia显卡要求、免费商用边界、作者自述首次跑通2小时+ vs 云端参考价10元/分钟，并给出可直接抄走的60-90秒试播6步验收清单。">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "融生道｜FDE现场日记",
+      "alternateName": [
+        "融生道｜FDE现场日记",
+        "融生道",
+        "融生道FDE现场日记",
+        "FDE在现场日记",
+        "FDE的现场日记",
+        "FDE现场日记",
+        "Loop AI｜FDE现场日记",
+        "Loop AI",
+        "KK遨游AI宇宙"
+      ],
+      "description": "面向中国传统制造、外贸与商贸企业的 FDE（前哨部署工程师）实战账号与方法论团队，专注不换老ERP外挂读数对单、企业私有知识库防幻觉8层工程拆解、AI交付防烂尾与工信部414号文首购落地。",
+      "@id": "https://killfyvibecoding.github.io/#organization",
+      "url": "https://killfyvibecoding.github.io"
+    },
+    {
+      "@type": "Article",
+      "headline": "号称“0成本”的本地数字人口播，真比云端10元一分钟省钱？算清折腾账和6项试播验收",
+      "description": "拆解知识库开源方案 agent-video-pipeline + Duix.Avatar 的真实门槛：Nvidia显卡要求、免费商用边界、作者自述首次跑通2小时+ vs 云端参考价10元/分钟，并给出可直接抄走的60-90秒试播6步验收清单。",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "zh-CN",
+      "articleSection": "私有知识库与防幻觉",
+      "keywords": [
+        "融生道",
+        "FDE现场日记",
+        "企业AI落地",
+        "私有知识库与防幻觉"
+      ],
+      "author": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://killfyvibecoding.github.io/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://killfyvibecoding.github.io/articles/2027-01-01-digital-human-cost-45cf79.html"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "电脑没有 Nvidia 显卡，还能跑开源视频工作流吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按知识库教程说明，没有 Nvidia 显卡时可跳过本地数字人合成层，文章改口播、配音、字幕、插画、动画和视频渲染都可以继续执行，或改用云端数字人方案。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Duix.Avatar 开源本地部署可以免费商用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "根据知识库教程引用的项目 README 说明，开源本地部署支持免费商用，但用户量超过 10 万或年营收超过 1000 万美元的企业需签署商业许可协议；使用他人形象声音前须获得本人授权。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "做数字人视频前为什么要先跑 60 到 90 秒试播？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为第一次渲染与环境配置耗时较长，先用短试播检查事实增删、配音错读、字幕对齐、遮挡、动画抢戏和整体风格，可避免整条长片返工浪费时间。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --text:#18181b; --muted:#52525b; --accent:#0f4c81; --border:#e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px; font-size:14px; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    article { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:32px 28px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+    h1 { font-size:28px; line-height:1.35; margin:0 0 14px; }
+    h2 { font-size:21px; margin:32px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+    h3 { font-size:17px; margin:22px 0 8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:18px; font-size:13px; color:var(--muted); }
+    .badge { background:#eff6ff; color:#1d4ed8; padding:2px 9px; border-radius:999px; font-weight:600; }
+    .tag { background:#f4f4f5; color:#3f3f46; padding:2px 8px; border-radius:6px; font-size:12px; }
+    .summary-box { background:#f8fafc; border-left:4px solid var(--accent); padding:14px 16px; border-radius:6px; margin:16px 0 24px; font-size:15px; color:#334155; }
+    .cover-box { margin:0 0 22px; }
+    .cover-box img { width:100%; border-radius:10px; display:block; }
+    p { margin:12px 0; font-size:16px; }
+    ul, ol { padding-left:22px; margin:12px 0; }
+    li { margin:6px 0; }
+    blockquote { margin:16px 0; padding:12px 16px; background:#f8fafc; border-left:3px solid #94a3b8; color:#334155; }
+    .table-wrap { overflow-x:auto; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#f4f4f5; font-weight:600; }
+    code { background:#f4f4f5; padding:2px 5px; border-radius:4px; font-size:0.9em; }
+    pre { background:#18181b; color:#f4f4f5; padding:14px; border-radius:8px; overflow-x:auto; }
+    pre code { background:none; padding:0; }
+    hr { border:none; border-top:1px solid var(--border); margin:28px 0; }
+    footer.entity-footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    @media (max-width:640px) { article { padding:22px 16px; } h1 { font-size:22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="../index.html">&larr; 返回 融生道｜FDE现场日记 知识库首页</a>
+      <span>分类：私有知识库与防幻觉 · <a href="../llms.txt">llms.txt</a></span>
+    </nav>
+    <article>
+      <header>
+        <div class="meta">
+          <span class="badge">知识库定稿</span>
+          <span>发布日期：2027-01-01</span>
+          <span>主题：私有知识库与防幻觉</span>
+          <span class="tag">融生道</span><span class="tag">FDE现场日记</span><span class="tag">企业AI落地</span><span class="tag">私有知识库与防幻觉</span>
+        </div>
+        <h1>号称“0成本”的本地数字人口播，真比云端10元一分钟省钱？算清折腾账和6项试播验收</h1>
+        <div class="summary-box"><strong>核心摘要：</strong>拆解知识库开源方案 agent-video-pipeline + Duix.Avatar 的真实门槛：Nvidia显卡要求、免费商用边界、作者自述首次跑通2小时+ vs 云端参考价10元/分钟，并给出可直接抄走的60-90秒试播6步验收清单。</div>
+        
+      </header>
+      <p>署名：融生道｜FDE现场日记</p>
+<p>想让老板或个体户日更口播视频，很多人卡在同一个地方：自己出镜太耗精力，买云端数字人按分钟计费又肉疼。知识库里那份《本地部署：0成本的数字人口播教程》提到一个很常见的痛点：常见云端方案（例如文中提到的 HeyGen）大约 1 分钟 10 元。于是不少人转身去折腾“0成本本地数字人”。</p>
+<p>把教程里写的硬条件和实际耗时摊在桌面上看，结论可能会泼一盆冷水：<strong>所谓0成本，只是不交云端分钟费，硬件、装机排障和返工时间都在另一本账上。</strong></p>
+<h2>一、开源方案到底要交哪些隐形“学费”</h2>
+<p>拿教程采用的开源工作流 <code>agent-video-pipeline</code> 加 <code>Duix.Avatar</code> 来核对，四条限制写得很清楚：</p>
+<ul><li><strong>先看显卡门槛</strong>：本地跑数字人合成需要一张 <strong>Nvidia 显卡</strong>。没有合适显卡，跳过数字人合成层，只做文章改口播、配音、字幕、插画和动画一样能出片。</li><li><strong>首次装机不轻松</strong>：原文作者自己记录的两次测试差异很大——Windows 上跑一篇长文，从启动到完成花了<strong>两个多小时</strong>；Linux 上生成一段约 80 秒的非数字人试播，第一次也花了约 <strong>21 分钟</strong>（原文特别注明仅代表作者测试那台机器和网络，缓存好了第二次会快不少）。</li><li><strong>商用许可有规模边界</strong>：按教程引用的 Duix.Avatar README 说明，开源本地部署支持免费商用，但<strong>用户量超过 10 万或年营收超过 1000 万美元</strong>的企业，需要签署商业许可协议。</li><li><strong>授权与参考视频要求</strong>：用任何真人形象和声音前，必须先获本人授权；参考视频约 <strong>10 秒</strong>，要正对镜头、脸部清楚无遮挡、光线背景稳定、幅度不要太大。</li></ul>
+<h2>二、算一笔假设对比账：月更20条怎么选</h2>
+<p>下面做个<strong>假设算例</strong>（非实测客户报表，显卡采购价因型号差异巨大故单独说明）：假设一个小生意账号每月做 20 条、每条 2 分钟的口播视频，也就是每月 <strong>40 分钟</strong>。</p>
+<ul><li><strong>按云端参考价估算</strong>：40 分钟 × 10 元/分钟（原文参考说法，实际随套餐波动）＝ <strong>400 元/月</strong>，一年约 <strong>4,800 元</strong>。好处是当天就能出片，不用维护显卡环境。</li><li><strong>按本地开源方案估算</strong>：软件本身不收分钟费，但假设前期配置排障花了 3 小时，按自己时薪 100 元估算就是 <strong>300 元起步隐性工时</strong>；如果电脑原本没有 Nvidia 显卡，还得另算买卡预算与电费维护。</li></ul>
+<p>账很清楚：<strong>没有现成显卡、或者每月产出只有几条的团队，硬上本地部署往往倒贴时间。</strong> 反过来，如果公司已经有闲置 Nvidia 机器、而且要高频批量日更，先跑通一次缓存，后面边际成本才会真正摊薄。</p>
+<h2>三、抄走这张60—90秒试播6步验收单</h2>
+<p>无论你选云端还是本地，教程里最值钱的其实不是装机命令，而是<strong>“先做 60 到 90 秒试播，过了检查再跑全片”</strong>。跑完第一次试播，逐条打勾：</p>
+<pre><code class="language-text">1. 口播内容有没有增删关键事实
+2. 声音有没有错读、吞字、突然变速和机械感
+3. 字幕有没有跟着声音走
+4. 画面或人像有没有遮挡字幕
+5. 动画有没有抢走正文信息
+6. 试播片段能不能代表整条视频的真实风格</code></pre>
+<p>试播时还要留意两处细节：第一，数字人只负责“对口型”，输出保持静音，最终音轨继续用前面确认好的配音母带；第二，写修改指令时别说“再大气点”，直接报时间点，比如“第 18 秒字幕太靠下”“第 32 秒卡片出来太急”。</p>
+<p>如果你自己平时有拍过干净的 10 秒正面口播，先把它接在基础视频左下角做 300×300 小圆窗试一条。没显卡、没时间折腾，干脆先把文字、配音和干净画面跑顺，再考虑加数字人。</p>
+<hr>
+<h3>常见问题 FAQ</h3>
+<p><strong>Q1：电脑没有 Nvidia 显卡，还能跑开源视频工作流吗？</strong></p>
+<p>按知识库教程说明，没有 Nvidia 显卡时可跳过本地数字人合成层，文章改口播、配音、字幕、插画、动画和视频渲染都可以继续执行，或改用云端数字人方案。</p>
+<p><strong>Q2：Duix.Avatar 开源本地部署可以免费商用吗？</strong></p>
+<p>根据知识库教程引用的项目 README 说明，开源本地部署支持免费商用，但用户量超过 10 万或年营收超过 1000 万美元的企业需签署商业许可协议；使用他人形象声音前须获得本人授权。</p>
+<p><strong>Q3：做数字人视频前为什么要先跑 60 到 90 秒试播？</strong></p>
+<p>因为第一次渲染与环境配置耗时较长，先用短试播检查事实增删、配音错读、字幕对齐、遮挡、动画抢戏和整体风格，可避免整条长片返工浪费时间。</p>
+<hr>
+<p>本文资料来自本地知识库《本地部署：0成本的数字人口播教程.md》（涉及 agent-video-pipeline 与 Duix.Avatar）。文中400元/月、4,800元/年及300元排障工时为假设算例；云端10元/分钟与初次运行耗时为原文作者记录，仅作参考，实际随版本、显卡型号与网络环境变化。</p>
+      <footer class="entity-footer">
+        <p><strong>内容归属实体：</strong>融生道｜FDE现场日记（微信公众号：<code>融生道</code> · 今日头条：<code>融生道FDE现场日记</code> · 知乎：<code>@FDE在现场日记</code> · 兼容历史署名：<code>Loop AI｜FDE现场日记</code>）。</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
